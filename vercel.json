@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "src": "/", "dest": "/v2s-fin-assist-social-calendar-july-august.html" }
+  ]
+}  
