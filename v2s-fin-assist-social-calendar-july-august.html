@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V2S Fin Assist — Static Post Calendar | July–August 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1E3A5F; --navy-deep:#142a47; --gold:#C9A227; --gold-soft:#e9d28a;
+  --ink:#1a2230; --muted:#5b6675; --line:#e3e7ee; --bg:#f5f7fb; --card:#ffffff;
+  --teal:#2f7d8a; --green:#1f9d57; --amber:#d98a1a; --blue:#2d6cdf; --red:#d2553f; --gray:#9aa3b2;
+  --shadow:0 8px 30px rgba(20,42,71,.10);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Merriweather',Georgia,serif;line-height:1.2;margin:0}
+a{color:var(--navy)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.serif{font-family:'Merriweather',serif}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--navy-deep),var(--navy) 60%,#28507f);color:#fff;padding:54px 0 46px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,39,.25),transparent 70%)}
+.hero .tag{display:inline-block;background:rgba(201,162,39,.18);color:var(--gold-soft);border:1px solid rgba(201,162,39,.4);padding:5px 14px;border-radius:30px;font-size:12.5px;font-weight:600;letter-spacing:.4px;text-transform:uppercase}
+.hero h1{font-size:40px;font-weight:900;margin:16px 0 8px;max-width:760px}
+.hero h1 span{color:var(--gold-soft)}
+.hero p.sub{font-size:17px;color:#cdd8e8;max-width:680px;margin:0 0 22px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.hero .meta span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:7px 13px;border-radius:8px;font-size:13px;color:#e7eef8}
+.progress-wrap{margin-top:26px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px;max-width:520px}
+.progress-wrap .lbl{display:flex;justify-content:space-between;font-size:13px;color:#dbe6f5;margin-bottom:8px}
+.bar{height:9px;background:rgba(255,255,255,.16);border-radius:6px;overflow:hidden}
+.bar > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-soft));transition:width .4s ease}
+
+/* SECTION */
+section{padding:42px 0}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:22px;cursor:pointer;user-select:none}
+.sec-head .k{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:1.5px;text-transform:uppercase}
+.sec-head h2{font-size:26px;color:var(--navy)}
+.sec-head .chev{margin-left:auto;color:var(--muted);font-size:14px;transition:transform .2s}
+.sec-head.collapsed .chev{transform:rotate(-90deg)}
+.sec-body{transition:opacity .2s}
+.sec-head.collapsed + .sec-body{display:none}
+
+/* STAT CARDS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.stat .n{font-family:'Merriweather',serif;font-size:30px;font-weight:900;color:var(--navy)}
+.stat .l{font-size:13px;color:var(--muted);margin-top:3px}
+.stat small{display:block;margin-top:8px;color:var(--gold);font-weight:600;font-size:12px}
+
+.cols2{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.card h3{font-size:19px;color:var(--navy);margin-bottom:10px}
+.card h4{font-size:14px;color:var(--gold);text-transform:uppercase;letter-spacing:.6px;margin:18px 0 8px}
+.persona{display:flex;gap:14px;align-items:flex-start}
+.persona .av{flex:0 0 56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Merriweather',serif;font-weight:900;font-size:22px}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:#eef2f8;border:1px solid var(--line);color:var(--navy);padding:6px 12px;border-radius:30px;font-size:13px;font-weight:500}
+.pill.gold{background:#fbf3da;border-color:#eddca5;color:#86691a}
+.voice{background:#f4f7fc;border-left:3px solid var(--gold);padding:12px 16px;border-radius:0 8px 8px 0;font-size:14.5px;color:#33415a}
+.pillar{padding:12px 0;border-bottom:1px dashed var(--line)}
+.pillar:last-child{border-bottom:0}
+.pillar b{color:var(--navy)}
+.pillar .g{font-size:12px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+
+/* CONTROLS */
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.btn{background:var(--navy);color:#fff;border:0;padding:11px 18px;border-radius:10px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;display:inline-flex;gap:8px;align-items:center;transition:.15s}
+.btn:hover{background:var(--navy-deep)}
+.btn.gold{background:var(--gold);color:#3a2e07}.btn.gold:hover{background:#b8932098;background:#b89320}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 20px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+
+/* CALENDAR */
+.month-title{font-size:21px;color:var(--navy);margin:30px 0 14px;display:flex;align-items:center;gap:10px}
+.month-title .dot{width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:9px}
+.dow{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;text-align:center;padding:4px 0}
+.cell{background:var(--card);border:1px solid var(--line);border-radius:11px;min-height:96px;padding:9px;position:relative;font-size:12px;transition:.15s}
+.cell.empty{background:transparent;border:0}
+.cell.has{cursor:pointer;border-left:4px solid var(--accent,var(--navy))}
+.cell.has:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.cell .dnum{font-weight:700;color:var(--ink);font-size:13px}
+.cell .ctype{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--accent,var(--navy))}
+.cell .cconcept{margin-top:4px;color:var(--muted);font-size:11px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cell .status-chip{position:absolute;bottom:7px;right:7px;font-size:14px;line-height:1;cursor:pointer;border:0;background:transparent;padding:2px}
+.cell .seas{position:absolute;top:8px;right:8px;font-size:12px}
+
+/* status tints */
+.st-progress{background:#fffaf0;border-color:#f0deb5}
+.st-scheduled{background:#f0f5ff;border-color:#cfe0ff}
+.st-published{background:#eefaf1;border-color:#c4ecd2}
+.st-hold{background:#fdf1ee;border-color:#f5cfc4}
+
+/* WEEK ARC */
+.arc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.arc .a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);position:relative}
+.arc .a .wk{font-size:12px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.5px}
+.arc .a h4{font-size:16px;color:var(--navy);margin:6px 0 6px;font-family:'Merriweather',serif}
+.arc .a p{font-size:13px;color:var(--muted);margin:0}
+.arc .a:after{content:"→";position:absolute;right:-12px;top:50%;color:var(--gold);font-weight:700}
+.arc .a:last-child:after{display:none}
+
+/* boosters / profile */
+.tile-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.tile h4{font-family:'Merriweather',serif;font-size:15px;color:var(--navy);margin-bottom:10px}
+.tile ul{margin:0;padding-left:18px}
+.tile li{margin-bottom:7px;font-size:13.5px}
+.bio{background:#0f1722;color:#e9eef6;border-radius:14px;padding:18px;font-size:13.5px;white-space:pre-line;font-family:'IBM Plex Sans';border:1px solid #243044}
+.bio .h{color:var(--gold-soft);font-weight:700;margin-bottom:6px;font-family:'Merriweather',serif}
+
+/* checklist */
+.check li{list-style:none;display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.check input{margin-top:3px;width:17px;height:17px;accent-color:var(--gold)}
+.check li.done span{text-decoration:line-through;color:var(--gray)}
+
+/* PANEL */
+.backdrop{position:fixed;inset:0;background:rgba(15,23,34,.5);opacity:0;visibility:hidden;transition:.2s;z-index:40}
+.backdrop.open{opacity:1;visibility:visible}
+.panel{position:fixed;top:0;right:0;height:100vh;width:440px;max-width:94vw;background:var(--bg);box-shadow:-10px 0 40px rgba(0,0,0,.25);transform:translateX(100%);transition:transform .25s ease;z-index:50;display:flex;flex-direction:column}
+.panel.open{transform:translateX(0)}
+.panel header{background:var(--navy-deep);color:#fff;padding:18px 20px;position:relative}
+.panel header .nav{position:absolute;top:14px;right:14px;display:flex;gap:6px}
+.panel header .nav button{background:rgba(255,255,255,.12);border:0;color:#fff;width:30px;height:30px;border-radius:8px;cursor:pointer;font-size:15px}
+.panel header .date{font-size:12px;color:var(--gold-soft);font-weight:600;letter-spacing:.3px}
+.panel header h3{font-size:18px;margin:5px 0 6px;font-family:'Merriweather',serif;padding-right:90px}
+.panel header .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.panel header .badges span{background:rgba(255,255,255,.12);padding:4px 9px;border-radius:6px;font-size:11px}
+.tabs{display:flex;background:#fff;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;background:none;border:0;padding:12px 4px;font-family:inherit;font-size:11.5px;font-weight:700;letter-spacing:.3px;color:var(--muted);cursor:pointer;text-transform:uppercase;border-bottom:3px solid transparent}
+.tabs button.active{color:var(--navy);border-bottom-color:var(--gold)}
+.panel .body{overflow-y:auto;padding:20px;flex:1}
+.fld{margin-bottom:16px}
+.fld .lab{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--gold);margin-bottom:5px}
+.fld .val{font-size:13.5px;color:var(--ink)}
+.swatches{display:flex;gap:8px;margin-top:4px}
+.swatches i{width:30px;height:30px;border-radius:7px;border:1px solid rgba(0,0,0,.1);display:inline-block}
+.copybox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px;font-size:13.5px;white-space:pre-line;position:relative;color:#2a3650}
+.copybtn{background:var(--navy);color:#fff;border:0;border-radius:7px;padding:6px 11px;font-size:12px;font-weight:600;cursor:pointer;margin-top:8px;font-family:inherit}
+.copybtn:hover{background:var(--navy-deep)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{background:#eef2f8;border:1px solid var(--line);color:var(--navy);padding:4px 9px;border-radius:20px;font-size:11.5px}
+.tags span.niche{background:#fbf3da;border-color:#eddca5;color:#86691a}
+.statusrow{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.statusrow button{border:1px solid var(--line);background:#fff;padding:6px 10px;border-radius:8px;font-size:12px;cursor:pointer;font-family:inherit}
+.statusrow button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.regen{width:100%;margin-top:14px;background:var(--gold);color:#3a2e07;border:0;padding:12px;border-radius:10px;font-weight:700;font-family:inherit;cursor:pointer;font-size:13.5px}
+.goalbadge{display:inline-block;background:var(--navy);color:#fff;padding:6px 13px;border-radius:30px;font-size:12.5px;font-weight:600}
+.protip{background:#fbf3da;border:1px solid #eddca5;border-radius:10px;padding:13px;font-size:13px;color:#705717}
+.bars .b{margin-bottom:9px}
+.bars .b .t{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:3px}
+.bars .b .track{height:8px;background:#eef2f8;border-radius:5px;overflow:hidden}
+.bars .b .track i{display:block;height:100%;background:linear-gradient(90deg,var(--navy),var(--teal))}
+
+footer{background:var(--navy-deep);color:#cdd8e8;padding:30px 0;text-align:center;font-size:13.5px;margin-top:30px}
+footer a{color:var(--gold-soft)}
+.note{background:#fbf3da;border:1px solid #eddca5;border-radius:10px;padding:13px 16px;font-size:13px;color:#705717;margin-top:16px}
+
+@media(max-width:860px){
+  .stats{grid-template-columns:1fr 1fr}
+  .cols2,.tile-grid{grid-template-columns:1fr}
+  .arc{grid-template-columns:1fr 1fr}.arc .a:after{display:none}
+  .hero h1{font-size:30px}
+  .panel{width:100%;max-width:100%;height:92vh;top:auto;bottom:0;border-radius:18px 18px 0 0;transform:translateY(100%)}
+  .panel.open{transform:translateY(0)}
+  .cal{gap:5px}.cell{min-height:82px;padding:6px}
+}
+@media print{
+  .backdrop,.panel,.controls,.status-chip,.sec-head .chev{display:none!important}
+  .sec-head.collapsed + .sec-body{display:block!important}
+  .cell{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Finance &amp; Lending · Coimbatore, Tamil Nadu</span>
+    <h1>V2S Fin Assist — <span>40 Static Posts</span><br>July &amp; August 2026</h1>
+    <p class="sub">A ready-to-publish static-post calendar for Instagram, Facebook &amp; LinkedIn — every post comes with a visual brief, copy-paste caption, hashtags, schedule and a performance goal.</p>
+    <div class="meta">
+      <span>📸 Instagram · Facebook · LinkedIn</span>
+      <span>🗓 20 posts July + 20 posts August</span>
+      <span>🖼 100% Static (1080×1080)</span>
+      <span>📍 TN · Karnataka · Kerala · Pondicherry</span>
+    </div>
+    <div class="progress-wrap">
+      <div class="lbl"><span>Publishing progress</span><span id="progTxt">0 of 40 published</span></div>
+      <div class="bar"><i id="progBar"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- POSTING SCHEDULE SUMMARY -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">01</span><h2>Posting Schedule</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="controls">
+      <button class="btn gold" onclick="exportCSV()">📥 Export Schedule as CSV</button>
+      <button class="btn ghost" onclick="resetStatus()">🔄 Reset all statuses</button>
+      <button class="btn ghost" onclick="window.print()">🖨 Print / Save as PDF</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n">5×</div><div class="l">posts per week</div><small>~20 / month</small></div>
+      <div class="stat"><div class="n">Tue·Thu·Sat</div><div class="l">strongest days</div><small>for finance / SME</small></div>
+      <div class="stat"><div class="n">9–11 AM</div><div class="l">+ 7–9 PM IST</div><small>best windows</small></div>
+      <div class="stat"><div class="n">Static</div><div class="l">format</div><small>graphic + caption</small></div>
+    </div>
+    <div class="note">⚙️ <b>Assumptions you can change:</b> built for Instagram + Facebook (primary) and LinkedIn (secondary), in clear English with light Tamil touches, on a navy-and-gold trust palette. Tell me if you'd prefer Tamil/Tanglish captions, a single platform, or different brand colours and I'll adjust.</div>
+  </div>
+</section>
+
+<!-- BRAND INTELLIGENCE -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">02</span><h2>Brand Intelligence</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="cols2">
+      <div class="card">
+        <h3>Audience Persona</h3>
+        <div class="persona">
+          <div class="av">R</div>
+          <div>
+            <b>Rajesh, 38 — SME &amp; textile business owner, Tirupur/Coimbatore</b>
+            <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">Runs a growing business, often needs quick working capital to buy stock or fund orders. Frustrated by slow bank paperwork and collateral demands. Wants funds in days, a local team he can trust, and clear terms.</p>
+          </div>
+        </div>
+        <h4>Top pain points</h4>
+        <div class="pill-row">
+          <span class="pill">Bank delays &amp; rejections</span>
+          <span class="pill">Collateral pressure</span>
+          <span class="pill">Cash-flow gaps before festive season</span>
+        </div>
+        <h4>What he wants</h4>
+        <div class="pill-row">
+          <span class="pill gold">Fast disbursal (within days)</span>
+          <span class="pill gold">A trusted local face</span>
+          <span class="pill gold">Simple, jargon-free process</span>
+        </div>
+        <h4>Secondary audience</h4>
+        <div class="pill-row">
+          <span class="pill">Salaried individuals (personal &amp; used-car loans)</span>
+          <span class="pill">Women entrepreneurs</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Brand Voice</h3>
+        <div class="voice"><b>Write like</b> a trusted local financial advisor who genuinely wants your business to grow — warm, clear and reassuring.<br><br><b>Never sound like</b> a pushy salesman or a cold, jargon-heavy corporate bank.</div>
+        <h4>Tone axes</h4>
+        <div class="bars">
+          <div class="b"><div class="t"><span>Formal</span><span>Casual</span></div><div class="track"><i style="width:55%"></i></div></div>
+          <div class="b"><div class="t"><span>Calm</span><span>High-energy</span></div><div class="track"><i style="width:45%"></i></div></div>
+          <div class="b"><div class="t"><span>Educational</span><span>Entertaining</span></div><div class="track"><i style="width:35%"></i></div></div>
+          <div class="b"><div class="t"><span>Corporate</span><span>Human</span></div><div class="track"><i style="width:70%"></i></div></div>
+        </div>
+        <h4>Seasonal hooks used</h4>
+        <div class="pill-row">
+          <span class="pill">GST Day (Jul 1)</span><span class="pill">ITR season (Jul 31)</span>
+          <span class="pill">Aadi month &amp; sales</span><span class="pill">Aadi Perukku</span>
+          <span class="pill gold">Independence Day · financial freedom</span>
+          <span class="pill gold">Varalakshmi · prosperity</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px">
+      <h3>Content Pillars</h3>
+      <div class="pillar"><span class="g">Conversion</span><br><b>① Loan Product Spotlights</b> — Business, Personal, Used-Car, Machinery, Mortgage/LAP, Cheque-based, Bill Discounting, Working Capital (OD/CC), Loan against Receivables.</div>
+      <div class="pillar"><span class="g">Authority · Saves</span><br><b>② Financial Education</b> — credit score, secured vs unsecured, EMI &amp; tenure, documents needed, when to borrow.</div>
+      <div class="pillar"><span class="g">Trust</span><br><b>③ Proof &amp; Numbers</b> — ₹500+ Cr disbursed yearly, 10,000+ customers, 5-day disbursal, No.1 in short-term working capital, bank/NBFC tie-ups, testimonials.</div>
+      <div class="pillar"><span class="g">Connection</span><br><b>④ Local &amp; Community</b> — 10 branches across Tamil Nadu &amp; Pondicherry, supporting local entrepreneurs, the team behind V2S.</div>
+      <div class="pillar"><span class="g">Relevance</span><br><b>⑤ Seasonal &amp; Topical</b> — festivals, tax season and business moments woven through both months.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">03</span><h2>The Calendar — tap any post</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="legend">
+      <span><i style="background:var(--navy)"></i>Product</span>
+      <span><i style="background:var(--teal)"></i>Education</span>
+      <span><i style="background:var(--gold)"></i>Proof / Trust</span>
+      <span><i style="background:var(--green)"></i>Community</span>
+      <span><i style="background:var(--red)"></i>Seasonal</span>
+      <span><i style="background:var(--blue)"></i>Engagement</span>
+      <span style="margin-left:auto">📋 Not started · ✏️ In progress · 🗓 Scheduled · ✅ Published · ⏸ On hold</span>
+    </div>
+    <div class="month-title"><span class="dot"></span> JULY 2026</div>
+    <div class="cal" id="calJul"></div>
+    <div class="month-title"><span class="dot"></span> AUGUST 2026</div>
+    <div class="cal" id="calAug"></div>
+  </div>
+</section>
+
+<!-- ARC -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">04</span><h2>The 2-Month Story Arc</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="arc">
+      <div class="a"><div class="wk">July · Weeks 1–2</div><h4>Introduce &amp; Educate</h4><p>Who V2S is, the full loan range, and the basics every borrower should know.</p></div>
+      <div class="a"><div class="wk">July · Weeks 3–4</div><h4>Build Trust &amp; Proof</h4><p>Numbers, testimonials, 5-day disbursal and tax-season relevance.</p></div>
+      <div class="a"><div class="wk">August · Weeks 1–2</div><h4>Engage &amp; Connect</h4><p>Local pride, festival moments, polls and the people behind the brand.</p></div>
+      <div class="a"><div class="wk">August · Weeks 3–4</div><h4>Convert &amp; Inspire</h4><p>Independence &amp; prosperity themes leading to a strong festive-season funding CTA.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT BOOSTERS -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">05</span><h2>Engagement Boosters Bank</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="tile-grid">
+      <div class="tile"><h4>📊 Poll prompts</h4><ul>
+        <li>"Biggest funding challenge? → Slow bank approval / Collateral demands"</li>
+        <li>"What would you fund first? → New machinery / More stock"</li>
+        <li>"Loan you'd consider? → Business loan / Working capital"</li>
+        <li>"How fast do you need funds? → Within a week / Within a month"</li>
+        <li>"Prefer? → Secured (lower rate) / Unsecured (no collateral)"</li>
+      </ul></div>
+      <div class="tile"><h4>⚖️ This or That</h4><ul>
+        <li>Grow with savings ⟷ Grow with smart credit</li>
+        <li>OD facility ⟷ Cash Credit</li>
+        <li>Buy the machine ⟷ Lease the machine</li>
+        <li>Pay full upfront ⟷ Spread it over EMIs</li>
+        <li>Walk into a branch ⟷ Apply on WhatsApp</li>
+      </ul></div>
+      <div class="tile"><h4>✏️ Fill-in-the-blank</h4><ul>
+        <li>"My business would grow faster if I had funds for ______."</li>
+        <li>"The one machine that would change my workshop is ______."</li>
+        <li>"This festive season, I'm planning to stock up on ______."</li>
+      </ul></div>
+      <div class="tile"><h4>🤝 UGC &amp; collab prompts</h4><ul>
+        <li>"Tag a business owner who deserves easier funding."</li>
+        <li>"Share your V2S story in the comments — we feature one every month."</li>
+        <li>"DM us a photo of your shop/workshop for a chance to be featured."</li>
+        <li><b>Giveaway idea:</b> Free EMI-calculator Excel + a 1-on-1 funding consultation for 3 commenters who tag 2 business friends.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILE OPTIMIZATION -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">06</span><h2>Profile Optimization</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="tile-grid">
+      <div class="bio"><div class="h">Instagram Bio (ready to paste)</div>💰 V2S Fin Assist | Loans made simple
+🏦 Business · Personal · Car · Machinery · Working Capital
+📍 Coimbatore HQ · 10 branches · TN·KA·KL·PY
+⚡ Funds in ~5 working days 👇
+wa.me/919150000340</div>
+      <div class="bio"><div class="h">LinkedIn "About" — first 2 lines</div>Helping Tamil Nadu's businesses and families access the right loan, fast — ₹500+ crores disbursed every year to 10,000+ customers.
+No. 1 in short-term working capital, with tie-ups across leading banks &amp; NBFCs and 10 branches statewide.</div>
+    </div>
+    <div class="tile-grid" style="margin-top:16px">
+      <div class="tile"><h4>📌 Instagram Highlights (5 covers)</h4><ul>
+        <li><b>Loans</b> — one cover per product, amounts &amp; eligibility</li>
+        <li><b>Reviews</b> — customer testimonials &amp; success stories</li>
+        <li><b>Process</b> — the 4-step, 5-day journey</li>
+        <li><b>Branches</b> — all 10 locations + maps</li>
+        <li><b>Apply</b> — documents needed + WhatsApp link</li>
+      </ul></div>
+      <div class="tile"><h4>🔗 Link-in-bio &amp; LinkedIn Featured</h4><ul>
+        <li>Use a simple link page (Linktree / Stan) → WhatsApp, each loan page, EMI calculator download, branch locator.</li>
+        <li><b>Featured 1:</b> "Apply in 2 minutes on WhatsApp"</li>
+        <li><b>Featured 2:</b> "Our loan range &amp; eligibility (PDF)"</li>
+        <li><b>Featured 3:</b> "Why 10,000+ customers chose V2S"</li>
+        <li><b>Logo/photo:</b> clean navy logo on white, gold accent — consistent across all 3 platforms.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section>
+  <div class="sec-head" onclick="toggle(this)"><span class="k">07</span><h2>Quick-Start Checklist</h2><span class="chev">▼</span></div>
+  <div class="sec-body">
+    <div class="card">
+      <ul class="check" id="checklist"></ul>
+    </div>
+    <div class="note">🎵 This calendar is 100% static graphics — no trending-audio needed. For any future Reels, always check current trending audio on the platform the week you post; audio trends cycle every 2–4 weeks.</div>
+  </div>
+</section>
+
+</div><!-- /wrap -->
+
+<footer>
+  <div class="wrap">
+    Prepared for <b style="color:#fff">V2S Finance Services Pvt Ltd</b> · July–August 2026 static-post calendar<br>
+    helpdesk@v2sfinassist.in · <a href="https://wa.me/919150000340">WhatsApp +91 91500 00340</a> · <a href="https://www.v2sfinassist.in/">v2sfinassist.in</a>
+  </div>
+</footer>
+
+<!-- PANEL -->
+<div class="backdrop" id="backdrop" onclick="closePanel()"></div>
+<aside class="panel" id="panel" aria-hidden="true">
+  <header>
+    <div class="nav">
+      <button onclick="navPost(-1)" title="Previous">◀</button>
+      <button onclick="navPost(1)" title="Next">▶</button>
+      <button onclick="closePanel()" title="Close">✕</button>
+    </div>
+    <div class="date" id="pDate"></div>
+    <h3 id="pConcept"></h3>
+    <div class="badges" id="pBadges"></div>
+  </header>
+  <div class="tabs">
+    <button class="active" data-tab="brief" onclick="setTab('brief')">Brief</button>
+    <button data-tab="copy" onclick="setTab('copy')">Copy</button>
+    <button data-tab="sched" onclick="setTab('sched')">Schedule</button>
+    <button data-tab="perf" onclick="setTab('perf')">Performance</button>
+  </div>
+  <div class="body" id="pBody"></div>
+</aside>
+
+<script>
+/* ---------- DATA ---------- */
+const TYPE_COLORS = {Product:'var(--navy)',Education:'var(--teal)',Proof:'var(--gold)',Community:'var(--green)',Seasonal:'var(--red)',Engagement:'var(--blue)'};
+const PAL = {
+  navygold:['#1E3A5F','#C9A227','#FFFFFF'],
+  goldcream:['#C9A227','#FBF3DA','#1E3A5F'],
+  tealnavy:['#2f7d8a','#1E3A5F','#F5F7FB'],
+  greennavy:['#1f9d57','#1E3A5F','#FFFFFF'],
+  festred:['#b8323a','#C9A227','#FFF7E6'],
+  freedom:['#1E3A5F','#1f9d57','#C9A227']
+};
+// 40 posts
+const POSTS = [
+/* ===================== JULY ===================== */
+{id:'J1',date:'Wed, Jul 1, 2026',m:'Jul',d:1,dow:3,plat:'Instagram · Facebook',type:'Seasonal',seas:'🧾',
+ concept:'Happy GST Day — "Your returns are filed, but is your working capital ready?"',
+ style:'Clean infographic-style static. Navy background, gold "GST DAY" ribbon top-left, a stylised invoice/calculator line-icon in gold.',
+ scene:'Flat vector composition — no photo needed. Centre headline, small V2S logo bottom-right, WhatsApp number as a footer strip.',
+ pal:'navygold', comp:'Centre-weighted; headline occupies top two-thirds, CTA strip at bottom.',
+ overlay:'"HAPPY GST DAY" (gold, all-caps) + "Returns filed. Is your working capital ready?" (white, bold Merriweather).',
+ design:'1080×1080 · Merriweather headline / IBM Plex Sans body · logo bottom-right · gold rule line under headline.',
+ caption:`Happy GST Day! 🧾\n\nYou've filed your returns on time — that's the easy part. The harder part? Keeping enough working capital in hand once GST and supplier payments go out.\n\nThat's where we come in. From bill discounting to OD/CC working-capital limits, V2S Fin Assist helps Tamil Nadu businesses keep cash flowing through every billing cycle.\n\nNo collateral options. Local team. Funds in about 5 working days.\n\n💬 DM us "GST" and we'll show you the right working-capital option for your business.`,
+ first:'Working capital, sorted. 💪 Drop "GST" in the DMs or WhatsApp us 👉 wa.me/919150000340',
+ tags:['#gstday','#workingcapitalloan','#coimbatorebusiness','#tirupurbusiness','#smefinanceindia','#businessloancoimbatore','#billdiscounting','#smefunding','#tamilnadubusiness','#cashflowmanagement','#msmeindia','#businessfinance','#loanindia','#smallbusinessindia','#financeindia','#businessgrowth','#v2sfinassist'],
+ cta:'DM "GST"', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — finance pages peak on the working day; GST Day is current.',
+ freq:'Post 1 of 5 this week', goal:'Awareness',
+ metrics:'Watch comments/DMs with "GST". Aim 15+ saves — useful working-capital reminder.',
+ protip:'Pin this as your first July post for the month — it frames V2S around cash flow, your strongest hook for SME owners.'},
+
+{id:'J2',date:'Fri, Jul 3, 2026',m:'Jul',d:3,dow:5,plat:'Instagram · Facebook',type:'Product',
+ concept:'Business Loan spotlight — up to ₹1 Crore, no collateral, 6-month vintage.',
+ style:'Bold product card. Split layout: left navy panel with the offer, right side a confident SME owner / shopfront photo.',
+ scene:'Right half: a real photo of a Coimbatore/Tirupur small-business owner standing in their shop or workshop, smiling. Left half: navy block with the headline and bullets.',
+ pal:'navygold', comp:'50/50 vertical split, rule-of-thirds subject on the right.',
+ overlay:'"BUSINESS LOAN up to ₹1 CRORE" (white+gold) · "No collateral · 6-month vintage · Quick approval".',
+ design:'1080×1080 · gold price figure largest element · 3 tick bullets · WhatsApp CTA button graphic bottom-left.',
+ caption:`Running a business is hard work — funding it shouldn't be. 💼\n\nWith a V2S Fin Assist Business Loan you can get from ₹1 Lakh up to ₹1 Crore, with NO collateral required. If you've been running your business for just 6 months, you may already be eligible.\n\nUse it for stock, raw material, marketing, new staff or expansion — your business, your call.\n\n✅ No collateral\n✅ Quick approval\n✅ Reasonable interest, flexible repayment\n\n📲 Apply on WhatsApp today — wa.me/919150000340`,
+ first:'Tag a business owner who needs this. 👇 #businessloancoimbatore',
+ tags:['#businessloancoimbatore','#businessloantirupur','#nocollateralloan','#smeloans','#unsecuredbusinessloan','#workingcapital','#msmeloans','#tamilnadubusiness','#businessfunding','#entrepreneurindia','#financecoimbatore','#smallbusinessloan','#businessloan','#loanindia','#businessgrowth','#startupindia','#v2sfinassist'],
+ cta:'Apply on WhatsApp', link:'wa.me/919150000340',
+ time:'7:30 PM IST', rationale:'Friday evening — owners review the week and plan; high intent for funding posts.',
+ freq:'Post 2 of 5 this week', goal:'Conversions',
+ metrics:'Track link clicks / WhatsApp taps. A solid product post should beat your account average reach.',
+ protip:'Use a genuine local face, not a stock corporate photo — relatability drives DMs for loan products.'},
+
+{id:'J3',date:'Sat, Jul 4, 2026',m:'Jul',d:4,dow:6,plat:'Instagram · Facebook · LinkedIn',type:'Proof',seas:'',
+ concept:'Big-number trust post — "₹500+ Crores disbursed every single year."',
+ style:'Premium stat card. Deep navy, oversized gold "₹500+ Cr" numeral, subtle coin/graph motif.',
+ scene:'No photo — typographic hero. Faint gold upward-arrow line in the background.',
+ pal:'goldcream', comp:'Centred giant numeral, supporting line below, logo lockup at base.',
+ overlay:'"₹500+ CRORES disbursed every year" + "to 10,000+ happy customers".',
+ design:'1080×1080 · numeral in Merriweather Black · gold on navy · thin gold border frame.',
+ caption:`Numbers tell a story of trust. 📈\n\nEvery year, V2S Fin Assist disburses ₹500+ crores to businesses and families across Tamil Nadu, Karnataka, Kerala and Pondicherry — and we've earned 10,000+ happy customers along the way.\n\nBehind every crore is a shop that expanded, a machine that got bought, a dream that moved forward.\n\nReady to write your chapter?\n\n💬 Save this and message us when you're ready to grow.`,
+ first:'Proudly built in Tamil Nadu, for Tamil Nadu. 🙌 #v2sfinassist',
+ tags:['#500crores','#trustedlender','#coimbatorefinance','#financialservices','#tamilnadubusiness','#10000customers','#businessloanindia','#smefinance','#nbfcpartner','#loancompanyindia','#financecoimbatore','#businessgrowthindia','#wealthcreation','#financeindia','#moneymatters','#successstory','#v2sfinassist'],
+ cta:'Save this', link:'v2sfinassist.in',
+ time:'10:30 AM IST', rationale:'Saturday late-morning scroll; trust content performs well on weekends across all 3 platforms.',
+ freq:'Post 3 of 5 this week', goal:'Trust / Reach',
+ metrics:'Saves + shares are the trust signal here. Aim share rate above 1%.',
+ protip:'Cross-post to LinkedIn with a slightly more formal first line — credibility numbers travel furthest there.'},
+
+{id:'J4',date:'Tue, Jul 7, 2026',m:'Jul',d:7,dow:2,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'Secured vs Unsecured loans — which one fits you? (single explainer card)',
+ style:'Two-column comparison infographic. Left "Secured", right "Unsecured", each with 3 quick points.',
+ scene:'Vector/iconographic — a padlock icon (secured) vs an open-hand icon (unsecured). Clean white background, navy text, gold dividers.',
+ pal:'tealnavy', comp:'Symmetrical two-column; header band on top.',
+ overlay:'"SECURED vs UNSECURED — which loan is right for you?"',
+ design:'1080×1080 · white bg · teal header band · gold vertical divider · footer CTA strip.',
+ caption:`Confused between a secured and an unsecured loan? Here's the simple version 👇\n\n🔒 SECURED — backed by an asset (property, etc.)\n• Higher limits (up to ₹50 Cr with V2S)\n• Lower interest rate\n• Best for big expansion / mortgage needs\n\n✋ UNSECURED — no collateral needed\n• Faster approval\n• Limits up to ₹5 Cr\n• Best for quick working capital\n\nNot sure which fits your situation? That's literally our job — and our guidance is free.\n\n📌 Save this for later, then DM us "GUIDE".`,
+ first:'Which one are you leaning towards — secured or unsecured? Tell us below 👇',
+ tags:['#securedloan','#unsecuredloan','#loanbasics','#financialliteracy','#businessloantips','#smefinance','#loanguide','#financeeducation','#moneytips','#businessfinance','#loanindia','#creditbasics','#tamilnadubusiness','#personalfinanceindia','#financetips','#smartborrowing','#v2sfinassist'],
+ cta:'DM "GUIDE"', link:'wa.me/919150000340',
+ time:'9:00 AM IST', rationale:'Tuesday morning — educational saves peak early-week; strong on LinkedIn too.',
+ freq:'Post 4 of 5 this week', goal:'Saves',
+ metrics:'Save rate > 3% = strong educational content. Reply to every "which one" comment with a follow-up question.',
+ protip:'Educational posts compound — pin this to your profile for a week to keep collecting saves.'},
+
+{id:'J5',date:'Thu, Jul 9, 2026',m:'Jul',d:9,dow:4,plat:'Instagram · Facebook',type:'Product',
+ concept:'Personal Loan spotlight — up to ₹1 Crore for life\'s big moments.',
+ style:'Warm lifestyle product card. A family/individual celebrating a milestone (home setup, wedding, education).',
+ scene:'Photo of a happy individual or couple at a warm, aspirational moment; navy caption bar across the bottom third with the offer.',
+ pal:'navygold', comp:'Subject upper two-thirds, info bar lower third.',
+ overlay:'"PERSONAL LOAN up to ₹1 CRORE" + "For the moments that matter".',
+ design:'1080×1080 · soft warm tone photo · navy info bar · gold amount.',
+ caption:`Some moments can't wait. 💛\n\nA wedding, a medical need, your child's education, a home upgrade — life's big moments deserve support, not stress.\n\nV2S Fin Assist Personal Loans go up to ₹1 Crore, with a simple process and reasonable interest. We handle the paperwork; you focus on what matters.\n\n✅ Simple documentation\n✅ Quick processing\n✅ Friendly local team\n\n📞 Call us or WhatsApp 919150000340 to check your eligibility today.`,
+ first:'What would you use a personal loan for? Share below 👇 #personalloan',
+ tags:['#personalloancoimbatore','#personalloanindia','#instantpersonalloan','#financialsupport','#weddingloan','#educationloan','#medicalloan','#loancoimbatore','#tamilnadu','#personalfinance','#quickloan','#loanindia','#moneymatters','#familyfinance','#financialfreedom','#easyloans','#v2sfinassist'],
+ cta:'Call / WhatsApp us', link:'wa.me/919150000340',
+ time:'7:30 PM IST', rationale:'Thursday evening — personal/lifestyle products do well in the home-scroll window.',
+ freq:'Post 5 of 5 this week', goal:'Conversions',
+ metrics:'Comment intent + profile visits. Reply to milestone comments warmly to build DMs.',
+ protip:'Keep the photo genuinely joyful — personal-loan posts convert on emotion, not on the number.'},
+
+{id:'J6',date:'Fri, Jul 10, 2026',m:'Jul',d:10,dow:5,plat:'Instagram · Facebook',type:'Community',seas:'',
+ concept:'"A V2S branch near you" — 10 branches across TN & Pondicherry.',
+ style:'Map-style static of Tamil Nadu with 10 pinned cities + Pondicherry, gold pins on a navy map.',
+ scene:'Stylised state map graphic (not a screenshot) with city labels: Coimbatore (HQ), Tirupur, Madurai, Chennai, Hosur, Trichy, Salem, Vellore + Pondicherry.',
+ pal:'navygold', comp:'Map centred, headline top, "find your branch" CTA bottom.',
+ overlay:'"10 BRANCHES. ONE TRUSTED TEAM." + city names as pins.',
+ design:'1080×1080 · navy map silhouette · gold location pins · clean city labels.',
+ caption:`Wherever you are in Tamil Nadu, we're closer than you think. 📍\n\nV2S Fin Assist has 10 branches — head office in Coimbatore, registered office in Tirupur, plus Madurai, Chennai, Hosur, Trichy, Salem, Vellore and Pondicherry — with services reaching Karnataka and Kerala too.\n\nThat means a real local team you can sit across from, not just an app.\n\n🏦 Walk in, call, or message us — whichever is easiest for you.\n\n📲 wa.me/919150000340`,
+ first:'Which city are you messaging us from? 👇 #coimbatore #tirupur #madurai',
+ tags:['#coimbatore','#tirupur','#maduraibusiness','#chennaifinance','#salem','#trichy','#hosur','#vellore','#pondicherry','#tamilnadu','#localbusiness','#branchnearyou','#financecoimbatore','#tamilnadubusiness','#southindia','#loannearme','#v2sfinassist'],
+ cta:'Find your branch', link:'v2sfinassist.in/contact.php',
+ time:'6:30 PM IST', rationale:'Friday evening — local pride posts get strong regional shares.',
+ freq:'Post 1 of 5 next week (Fri lead-in)', goal:'Reach / Connection',
+ metrics:'Watch city-tag comments and shares. Local reach > follower count = success.',
+ protip:'Boost this ₹200–300 to people within 10 km of each branch city — cheap, hyper-relevant reach.'},
+
+{id:'J7',date:'Sat, Jul 11, 2026',m:'Jul',d:11,dow:6,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"What is a credit score — and why it quietly decides your loan."',
+ style:'Gauge/meter infographic — a speedometer-style credit-score dial from 300 to 900, gold needle.',
+ scene:'Vector dial graphic on light background, score bands coloured (poor→excellent), short explainer points beside it.',
+ pal:'tealnavy', comp:'Dial left, 3 takeaways right.',
+ overlay:'"YOUR CREDIT SCORE = your loan\'s first impression"',
+ design:'1080×1080 · light bg · teal/gold dial · navy text.',
+ caption:`Before any lender says yes, they look at one number: your credit score. 📊\n\nThink of it as your financial reputation. A higher score (usually 750+) means easier approvals and better rates. A lower one means more questions.\n\n3 quick ways to build it 👇\n1️⃣ Pay EMIs and bills ON TIME, every time\n2️⃣ Don't max out your credit limits\n3️⃣ Keep old accounts open — longer history helps\n\nGood news: on-time repayment of a V2S loan also helps build your credit over time.\n\n💾 Save this and share it with someone planning to borrow.`,
+ first:'What\'s the #1 thing people get wrong about credit scores? We\'ll answer in the comments 👇',
+ tags:['#creditscore','#cibilscore','#financialliteracy','#creditscoreindia','#loaneligibility','#moneytips','#financeeducation','#smartfinance','#creditbuilding','#personalfinanceindia','#loanbasics','#financetips','#moneymatters','#businessfinance','#tamilnadu','#savemoney','#v2sfinassist'],
+ cta:'Save & share', link:'v2sfinassist.in',
+ time:'10:30 AM IST', rationale:'Saturday morning — explainers earn saves; LinkedIn loves practical finance.',
+ freq:'Post 2 of 5 this week', goal:'Saves / Shares',
+ metrics:'Save rate is the key metric. 50+ comments? Reply with a question to deepen the thread.',
+ protip:'Turn the 3 tips into your highlight cover "Credit Tips" so new visitors find it instantly.'},
+
+{id:'J8',date:'Tue, Jul 14, 2026',m:'Jul',d:14,dow:2,plat:'Instagram · Facebook',type:'Product',
+ concept:'Used Car Loan spotlight — drive home your next car, simply.',
+ style:'Lifestyle product card. A happy customer receiving keys to a pre-owned car.',
+ scene:'Photo: person standing beside a clean used car holding keys, daylight. Navy info bar lower third.',
+ pal:'navygold', comp:'Car + subject upper two-thirds, info bar bottom.',
+ overlay:'"USED CAR LOAN — own it, the easy way."',
+ design:'1080×1080 · bright daylight photo · navy bar · gold CTA.',
+ caption:`Found the right second-hand car? Let's get you the keys. 🚗\n\nA V2S Fin Assist Used Car Loan helps you finance a pre-owned vehicle without draining your savings — simple paperwork, friendly terms, quick processing.\n\nPerfect for your family ride, your business deliveries, or that upgrade you've been postponing.\n\n✅ Easy documentation\n✅ Reasonable interest\n✅ Local support, start to finish\n\n📲 Message us the car you're eyeing — we'll handle the finance.`,
+ first:'New ride loading? Tell us your dream second-hand car 👇 #usedcarloan',
+ tags:['#usedcarloan','#carloancoimbatore','#preownedcar','#carloanindia','#secondhandcar','#autoloan','#vehicleloan','#carfinance','#tamilnadu','#coimbatore','#easyloans','#loanindia','#carbuying','#financecoimbatore','#dreamcar','#quickloan','#v2sfinassist'],
+ cta:'Message us', link:'wa.me/919150000340',
+ time:'7:00 PM IST', rationale:'Tuesday evening — aspirational purchase content fits the evening scroll.',
+ freq:'Post 3 of 5 this week', goal:'Awareness / Conversions',
+ metrics:'Profile visits + DMs naming a car model = warm leads. Follow up fast.',
+ protip:'Reply to every car mention with "great choice — DM us the budget and we\'ll check options" to open a sales thread.'},
+
+{id:'J9',date:'Wed, Jul 15, 2026',m:'Jul',d:15,dow:3,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Customer testimonial — Sathish Kumar, business loan.',
+ style:'Quote-card testimonial. Navy card, large gold quotation mark, customer name + "Business Loan customer".',
+ scene:'Typographic quote card; optional simple avatar circle. No stock face if not authorised — use initials monogram.',
+ pal:'goldcream', comp:'Quote centred, attribution bottom, 5 gold stars.',
+ overlay:'★★★★★ + the quote + "— Sathish Kumar".',
+ design:'1080×1080 · navy bg · gold quote mark · white quote text.',
+ caption:`Real words from a real V2S customer 💬\n\n"V2S Fin Assist has provided me with great customer service. The representatives are always responsive and coordinated. They never left me waiting or feeling lost during the process." — Sathish Kumar, Business Loan customer ⭐⭐⭐⭐⭐\n\nThis is what we work for every single day: a process that feels supported, not stressful.\n\nWant the same experience? We're one message away.\n\n📲 wa.me/919150000340`,
+ first:'Thank you, Sathish! 🙏 Our customers are our biggest pride. #v2sfinassist',
+ tags:['#customertestimonial','#happycustomer','#businessloan','#customerreview','#trustedlender','#coimbatorebusiness','#5starservice','#clientlove','#financialservices','#smefinance','#tamilnadubusiness','#loanindia','#realstories','#customerfirst','#businessloancoimbatore','#wordofmouth','#v2sfinassist'],
+ cta:'DM us', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — social proof converts during working-day browsing; strong on LinkedIn.',
+ freq:'Post 4 of 5 this week', goal:'Trust',
+ metrics:'Saves + DM enquiries. Testimonials warm cold leads — track resulting messages.',
+ protip:'Ask Sathish for permission to film a 10-second video version later — testimonial Reels outperform cards 3:1.'},
+
+{id:'J10',date:'Fri, Jul 17, 2026',m:'Jul',d:17,dow:5,plat:'Instagram · Facebook',type:'Seasonal',seas:'🛍️',
+ concept:'Aadi month begins — "Stock up for the Aadi sale rush with quick working capital."',
+ style:'Festive-retail static. Warm Aadi tones (deep red + gold), shop/retail motif, "AADI" lettering.',
+ scene:'Vector of a bustling shop / "SALE" tags; or a real photo of a busy retail counter. Gold "AADI SEASON" banner.',
+ pal:'festred', comp:'Festive header band, product/shop imagery, CTA strip.',
+ overlay:'"AADI SALES ARE COMING — is your stock ready?"',
+ design:'1080×1080 · warm red+gold · festive but clean · navy CTA strip.',
+ caption:`Aadi is here — and for Tamil Nadu's shops, that means SALE season. 🛍️\n\nMore footfall means more stock, more staff, more cash needed up front. Don't let a cash-flow gap cost you the season's biggest sales.\n\nV2S Fin Assist working-capital and short-term funding options help you stock up now and pay as your sales roll in:\n• OD / CC limits up to ₹10 Cr\n• Bill discounting up to ₹15 Cr\n• Funds in about 5 working days\n\n🛒 Gear up for Aadi — DM us "AADI" to get started.`,
+ first:'Retailers, are you ready for the Aadi rush? 👇 #aadisale #aadioffer',
+ tags:['#aadisale','#aadioffer','#aadimonth','#retailbusiness','#workingcapital','#stockfinance','#shopowners','#tamilnaduretail','#festiveseason','#smefunding','#coimbatorebusiness','#tirupur','#businessloan','#cashflow','#billdiscounting','#tamilnadu','#v2sfinassist'],
+ cta:'DM "AADI"', link:'wa.me/919150000340',
+ time:'7:30 PM IST', rationale:'Aadi season opener; Friday evening reaches retail owners planning the weekend.',
+ freq:'Post 5 of 5 this week', goal:'Conversions / Relevance',
+ metrics:'DMs with "AADI" + saves from retailers. Time-sensitive = act on leads same day.',
+ protip:'This is your highest-intent seasonal post for July — consider a small boost targeted at "shop owners / retail".'},
+
+{id:'J11',date:'Sat, Jul 18, 2026',m:'Jul',d:18,dow:6,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"5 documents you need to apply for a business loan." (checklist card)',
+ style:'Checklist infographic — 5 ticked document icons, clean and skimmable.',
+ scene:'Vector document/file icons with gold ticks on white. Numbered 1–5.',
+ pal:'tealnavy', comp:'Vertical numbered list, header on top, CTA at base.',
+ overlay:'"5 DOCUMENTS to get your business loan approved faster"',
+ design:'1080×1080 · white bg · teal numbers · gold ticks.',
+ caption:`Want a faster business-loan approval? Keep these ready 👇\n\n📄 1. ID & address proof (Aadhaar / PAN)\n📄 2. Business proof (registration / GST / 6-month vintage)\n📄 3. Bank statements (last 6–12 months)\n📄 4. Recent ITR / financials\n📄 5. Photos & basic KYC\n\nThat's it. Have these on hand and the process moves much quicker — and our team helps you with every step, free of charge.\n\n💾 Save this checklist before you apply.\n\n📲 Questions? WhatsApp 919150000340.`,
+ first:'Save this so you\'re never caught scrambling for papers. 📌 #businessloan',
+ tags:['#businessloandocuments','#loanchecklist','#businessloantips','#smeloans','#loanapproval','#financetips','#businessfinance','#documentchecklist','#msmeindia','#loanguide','#entrepreneurindia','#coimbatorebusiness','#tamilnadubusiness','#financialliteracy','#easyloans','#businessgrowth','#v2sfinassist'],
+ cta:'Save this', link:'wa.me/919150000340',
+ time:'10:30 AM IST', rationale:'Saturday morning — practical checklists are top savers.',
+ freq:'Post 1 of 5 next week', goal:'Saves',
+ metrics:'Save rate is everything here. High saves = ready-to-apply audience; expect DMs to follow.',
+ protip:'Repurpose this exact checklist as a pinned comment template you reuse on every product post.'},
+
+{id:'J12',date:'Mon, Jul 20, 2026',m:'Jul',d:20,dow:1,plat:'Instagram · Facebook',type:'Product',
+ concept:'Machinery Loan spotlight — upgrade your workshop, grow your output.',
+ style:'Industrial product card. A workshop/factory machine in action, sparks/work in progress.',
+ scene:'Photo: a small-factory machine or workshop tool being operated (textile loom, lathe, printing press — fits Tirupur/Coimbatore). Navy info bar.',
+ pal:'navygold', comp:'Machine fills frame, info bar lower third.',
+ overlay:'"MACHINERY LOAN — upgrade now, repay as you produce."',
+ design:'1080×1080 · industrial photo · navy bar · gold CTA.',
+ caption:`The right machine pays for itself. ⚙️\n\nNew equipment means faster output, lower costs and bigger orders you can finally say yes to. A V2S Fin Assist Machinery Loan helps you upgrade without locking up your working capital.\n\nPerfect for Coimbatore & Tirupur's manufacturers, textile units and workshops.\n\n✅ Finance new or upgraded machinery\n✅ Flexible repayment aligned to your cash flow\n✅ Fast, local support\n\n🔧 Planning an upgrade? DM us "MACHINE".`,
+ first:'What machine would change your business most? 👇 #machineryloan',
+ tags:['#machineryloan','#equipmentfinance','#manufacturingindia','#textilebusiness','#coimbatoreindustry','#tirupurtextile','#workshopupgrade','#smemanufacturing','#businessloan','#capitalexpenditure','#msmeindia','#factoryfinance','#tamilnadubusiness','#industrialloan','#businessgrowth','#machinefinance','#v2sfinassist'],
+ cta:'DM "MACHINE"', link:'wa.me/919150000340',
+ time:'10:00 AM IST', rationale:'Monday morning — manufacturers plan the week; capex content lands well.',
+ freq:'Post 2 of 5 this week', goal:'Conversions',
+ metrics:'DMs naming a machine type = qualified leads. Pass to the relevant branch fast.',
+ protip:'Speak to Tirupur textile & Coimbatore engineering audiences specifically — name their industries in the visual.'},
+
+{id:'J13',date:'Wed, Jul 22, 2026',m:'Jul',d:22,dow:3,plat:'Instagram · Facebook',type:'Engagement',
+ concept:'Poll-style engagement — "What\'s your biggest business funding challenge?"',
+ style:'Question/poll static. Bold question with two visual answer options as tappable-looking buttons.',
+ scene:'Split design: "Slow bank approvals" vs "Collateral demands" as two coloured option blocks. Encourage comment.',
+ pal:'tealnavy', comp:'Question top, two option blocks, "comment A or B" prompt.',
+ overlay:'"What\'s your BIGGEST funding challenge? 🅰️ Slow approvals 🅱️ Collateral"',
+ design:'1080×1080 · two-tone option blocks · big question type · prompt at base.',
+ caption:`Let's be honest — what's the most frustrating part of getting business funding? 🤔\n\n🅰️ Banks taking forever to approve\n🅱️ Being asked for collateral you'd rather not pledge\n\nComment A or B 👇 — we read every reply, and we'll share how V2S solves both (no-collateral options + disbursal in about 5 working days).\n\nYour answer helps us help you better.`,
+ first:'A or B? Drop it below — we\'re genuinely curious 👇',
+ tags:['#businessfunding','#smechallenges','#businessloan','#poll','#entrepreneurlife','#smeindia','#businessstruggles','#workingcapital','#financetips','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#businessgrowth','#fundingsolutions','#smallbusinessindia','#askingyou','#v2sfinassist'],
+ cta:'Comment A or B', link:'wa.me/919150000340',
+ time:'1:00 PM IST', rationale:'Lunch-window engagement post — easy reply prompt drives comments fast.',
+ freq:'Post 3 of 5 this week', goal:'Comments / DMs',
+ metrics:'Comment count is the goal — aim 40+. Reply to each within the first hour to boost reach.',
+ protip:'Whatever option wins, make your NEXT post the solution to it — turn the poll into a content thread.'},
+
+{id:'J14',date:'Thu, Jul 23, 2026',m:'Jul',d:23,dow:4,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Speed promise — "Funds disbursed within 5 working days." (4-step process)',
+ style:'Process infographic — 4 numbered steps: Submit docs → Process → Approval → Disbursal.',
+ scene:'Horizontal/vertical 4-step flow with gold connector arrows; "5 working days" badge prominent.',
+ pal:'navygold', comp:'4 step icons in sequence, speed badge highlighted.',
+ overlay:'"FROM APPLICATION TO FUNDS — in about 5 working days."',
+ design:'1080×1080 · navy bg · gold step numbers · white connectors.',
+ caption:`Need funds fast? Here's exactly how it works at V2S 👇\n\n1️⃣ Submit your documents\n2️⃣ We process &amp; verify\n3️⃣ Quick approval\n4️⃣ Loan agreement &amp; disbursal\n\n⚡ Most loans are approved and disbursed within 5 working days.\n\nNo endless waiting, no chasing files — just a clear, supported process with a local team beside you.\n\n📲 Ready to start step 1? WhatsApp us 919150000340.`,
+ first:'5 working days. That\'s the V2S promise. ⚡ #fastloan',
+ tags:['#fastloan','#quickdisbursal','#5days','#loanprocess','#businessloan','#easyloans','#quickapproval','#financialservices','#smefinance','#coimbatorebusiness','#loanindia','#fastfunding','#tamilnadubusiness','#workingcapital','#hasslefree','#trustedlender','#v2sfinassist'],
+ cta:'Start step 1', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — speed/process content reassures during decision-making hours.',
+ freq:'Post 4 of 5 this week', goal:'Conversions / Trust',
+ metrics:'Profile visits + DMs. The "5 days" claim is your sharpest conversion lever — track its CTR.',
+ protip:'Use this as a reply-image whenever someone asks "how long does it take?" in comments or DMs.'},
+
+{id:'J15',date:'Sat, Jul 25, 2026',m:'Jul',d:25,dow:6,plat:'Instagram · Facebook',type:'Product',
+ concept:'Mortgage Loan / Loan Against Property — unlock the value of what you own (up to ₹50 Cr secured).',
+ style:'Premium property card. A respectable home/commercial building, gold key motif.',
+ scene:'Photo of a tidy independent house or commercial property; navy info bar with the secured-loan figure.',
+ pal:'navygold', comp:'Property upper, info bar lower third.',
+ overlay:'"LOAN AGAINST PROPERTY — up to ₹50 Crore, lower rates."',
+ design:'1080×1080 · property photo · navy bar · gold amount.',
+ caption:`Your property is more than an address — it's working capital waiting to be used. 🏠\n\nA V2S Fin Assist Loan Against Property (mortgage loan) lets you unlock funds against your home or commercial space — with higher limits (up to ₹50 Cr secured) and lower interest than unsecured options.\n\nIdeal for major expansion, consolidating costs, or large business needs.\n\n✅ High loan amounts\n✅ Attractive secured rates\n✅ Flexible, long repayment tenures\n\n🏦 Curious how much you could unlock? DM us "PROPERTY".`,
+ first:'Big plans need big funding. Let your property help. 🔑 #loanagainstproperty',
+ tags:['#loanagainstproperty','#mortgageloan','#propertyloan','#securedloan','#lap','#businessexpansion','#financecoimbatore','#realestatefinance','#highvalueloan','#tamilnadubusiness','#propertyfinance','#coimbatore','#loanindia','#capitalfunding','#businessloan','#assetfinance','#v2sfinassist'],
+ cta:'DM "PROPERTY"', link:'wa.me/919150000340',
+ time:'10:30 AM IST', rationale:'Weekend morning — high-value, considered products suit relaxed weekend browsing.',
+ freq:'Post 5 of 5 this week', goal:'Conversions',
+ metrics:'Fewer but higher-value DMs. One good LAP lead can be worth dozens of small ones.',
+ protip:'LAP buyers research carefully — reply to DMs with a calm, consultative tone, never hard-sell.'},
+
+{id:'J16',date:'Mon, Jul 27, 2026',m:'Jul',d:27,dow:1,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"Cheque-based / short-term funding — explained simply."',
+ style:'Explainer card with a stylised cheque graphic and a short "how it works" flow.',
+ scene:'Vector cheque illustration + 3 quick "good for" points. Clean, navy/teal.',
+ pal:'tealnavy', comp:'Cheque visual left, points right.',
+ overlay:'"SHORT-TERM FUNDING — bridge the gap, keep moving."',
+ design:'1080×1080 · light bg · teal accents · gold highlights.',
+ caption:`Ever had a big order land but cash tied up elsewhere? Short-term funding is built for exactly that. 💸\n\nCheque-based / short-term loans give you a quick cash bridge to:\n• Grab a time-sensitive opportunity\n• Cover a temporary cash-flow gap\n• Pay suppliers while you wait on receivables\n\nWith V2S, cheque-based options go up to ₹50 Cr — fast, flexible, and designed around your billing cycle.\n\n📌 Save this — it's the option most owners don't know they have.\n📲 Learn more: WhatsApp 919150000340.`,
+ first:'Did you know about this option? Most business owners don\'t. 👀 Save it 📌',
+ tags:['#shorttermloan','#chequebasedloan','#bridgefinance','#workingcapital','#cashflow','#businessfunding','#smefinance','#quickfunding','#financetips','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#businessloan','#financialsolutions','#loanindia','#smartfinance','#v2sfinassist'],
+ cta:'Save this', link:'wa.me/919150000340',
+ time:'10:00 AM IST', rationale:'Monday morning — niche education works as week-opener authority content.',
+ freq:'Post 1 of 4 this week', goal:'Saves / Authority',
+ metrics:'Saves + "I didn\'t know this" comments. Educating on lesser-known products builds you as the expert.',
+ protip:'This is a gap competitors rarely explain — own it. Make a whole highlight on "lesser-known loans".'},
+
+{id:'J17',date:'Tue, Jul 28, 2026',m:'Jul',d:28,dow:2,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Authority flex — "No. 1 in Short-Term Working Capital solutions."',
+ style:'Award-style badge card. A gold "#1" seal/badge on deep navy, confident and premium.',
+ scene:'Typographic + badge graphic; faint laurel motif in gold.',
+ pal:'goldcream', comp:'Badge centred, claim above, supporting line below.',
+ overlay:'"#1 in SHORT-TERM WORKING CAPITAL" + "trusted by 10,000+ customers".',
+ design:'1080×1080 · navy bg · gold badge/laurels · white text.',
+ caption:`When it comes to short-term working capital, we don't just participate — we lead. 🏆\n\nV2S Fin Assist proudly holds the No. 1 position in short-term working-capital solutions, backed by 10,000+ customers, 100+ team members and 500+ connectors across Tamil Nadu.\n\nFast cash when your business needs it most — that's our specialty, and it's why owners keep coming back.\n\n💬 Want the No.1 team on your side? Message us today.`,
+ first:'Built on trust, earned through service. 🙏 #workingcapital #v2sfinassist',
+ tags:['#workingcapital','#number1','#shorttermfunding','#trustedlender','#businessfinance','#smeleader','#coimbatorefinance','#financialservices','#10000customers','#tamilnadubusiness','#businessloan','#cashflowsolutions','#nbfcpartner','#loancompany','#financeleader','#businessgrowth','#v2sfinassist'],
+ cta:'Message us', link:'wa.me/919150000340',
+ time:'9:00 AM IST', rationale:'Tuesday morning — authority claims build credibility during the working week; strong on LinkedIn.',
+ freq:'Post 2 of 4 this week', goal:'Trust / Authority',
+ metrics:'Shares + saves + profile visits. A "#1" claim should lift profile traffic — watch that spike.',
+ protip:'Keep this claim consistent with your website wording so it reinforces, never contradicts, your other channels.'},
+
+{id:'J18',date:'Wed, Jul 29, 2026',m:'Jul',d:29,dow:3,plat:'Instagram · Facebook',type:'Product',
+ concept:'Bill Discounting spotlight — turn unpaid invoices into instant cash (up to ₹15 Cr).',
+ style:'Cash-flow product card. An invoice transforming into cash, gold flow arrow.',
+ scene:'Vector: invoice → arrow → rupee notes. Navy info bar with the figure.',
+ pal:'navygold', comp:'Invoice-to-cash flow centred, info bar bottom.',
+ overlay:'"BILL DISCOUNTING — get paid now, not in 90 days."',
+ design:'1080×1080 · navy bg · gold flow arrow · CTA strip.',
+ caption:`Why wait 60–90 days to get paid on an invoice? 🧾➡️💰\n\nBill discounting lets you turn your unpaid sales/purchase invoices into working cash today — so you can keep buying, producing and growing without the wait.\n\nWith V2S Fin Assist:\n• Bill discounting up to ₹15 Cr\n• Both sales &amp; purchase invoicing\n• Fast, cycle-friendly process\n\nStop letting receivables freeze your growth.\n\n📲 DM us "BILLS" to learn how it works for your business.`,
+ first:'Cash stuck in invoices? Free it up. 💸 #billdiscounting',
+ tags:['#billdiscounting','#invoicefinancing','#workingcapital','#tradefinance','#cashflowsolutions','#receivablesfinance','#businessfunding','#smefinance','#coimbatorebusiness','#tamilnadubusiness','#invoicefactoring','#msmeindia','#businessloan','#financialsolutions','#getpaidfaster','#b2bfinance','#v2sfinassist'],
+ cta:'DM "BILLS"', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — B2B cash-flow tools land best during business hours.',
+ freq:'Post 3 of 4 this week', goal:'Conversions',
+ metrics:'DMs with "BILLS" from B2B owners. These are high-value, repeat-use clients — nurture them.',
+ protip:'Target wholesalers, manufacturers and suppliers — anyone who sells on credit terms is your buyer here.'},
+
+{id:'J19',date:'Thu, Jul 30, 2026',m:'Jul',d:30,dow:4,plat:'Instagram · Facebook · LinkedIn',type:'Community',
+ concept:'"The people behind V2S" — 100+ employees & 500+ connectors working for your growth.',
+ style:'Warm team/culture card. A real team photo or a friendly illustrated group, "behind the scenes" feel.',
+ scene:'Group photo of the V2S team (or branch staff) smiling; or a warm illustrated montage. Caption band with the numbers.',
+ pal:'greennavy', comp:'Team upper, numbers band lower.',
+ overlay:'"100+ people. 500+ connectors. 1 goal — your growth."',
+ design:'1080×1080 · warm photo · navy band · gold numbers.',
+ caption:`Behind every approved loan is a team that genuinely cares. 🤝\n\nV2S Fin Assist runs on 100+ dedicated employees and 500+ connectors across Tamil Nadu — real people who answer your calls, walk you through paperwork and make sure you're never left guessing.\n\nWe're not an app or a faceless call centre. We're your neighbours, working to move your goals forward.\n\nThank you to every customer who lets us be part of your journey. 💛\n\n💬 Come meet the team — your nearest branch is ready for you.`,
+ first:'Real people, real support. That\'s the V2S difference. 🙌 #v2sfinassist',
+ tags:['#teamwork','#behindthescenes','#ourteam','#peoplefirst','#customerservice','#coimbatore','#localbusiness','#financialservices','#companyculture','#tamilnadu','#trustedteam','#humanbanking','#smefinance','#communitybusiness','#workfamily','#businessloan','#v2sfinassist'],
+ cta:'Meet the team', link:'v2sfinassist.in/about-us.php',
+ time:'5:30 PM IST', rationale:'Thursday evening — culture/human content resonates as the week winds down.',
+ freq:'Post 4 of 4 this week', goal:'Connection / Trust',
+ metrics:'Comments + shares (people love tagging staff they know). Warmth → long-term trust.',
+ protip:'Tag your own team members if they\'re on social — their networks amplify reach for free.'},
+
+{id:'J20',date:'Fri, Jul 31, 2026',m:'Jul',d:31,dow:5,plat:'Instagram · Facebook · LinkedIn',type:'Seasonal',seas:'🧾',
+ concept:'ITR deadline reminder — "Filed your return? A clean ITR = easier loan approval."',
+ style:'Reminder/utility card. Calendar showing July 31 circled, "DEADLINE" stamp, helpful tone.',
+ scene:'Vector calendar with 31 circled in gold + a tax-form icon. Light, clear, useful.',
+ pal:'tealnavy', comp:'Calendar focal point, tip below, CTA strip.',
+ overlay:'"ITR DEADLINE: JULY 31 — filed yours yet?"',
+ design:'1080×1080 · light bg · gold circle on the 31 · navy text.',
+ caption:`Friendly reminder: July 31 is the usual last date to file your income tax return for the year. 🧾⏰\n\nHere's something many people don't realise — a clean, on-time ITR makes your next loan SO much easier. Lenders use it to check income and eligibility, so a filed return = faster approvals and better terms.\n\nSo today, do two good things for your future:\n✅ File your ITR\n✅ Bookmark V2S for whenever you need funding\n\n(Dates can change — always confirm the current deadline with your tax advisor.)\n\n📲 Planning a loan after filing? Let's talk: 919150000340.`,
+ first:'Did you file yet? 🙋 Save this reminder &amp; tag someone who forgot 👇',
+ tags:['#itrfiling','#incometaxreturn','#taxdeadline','#itr2026','#taxtips','#financialplanning','#loaneligibility','#personalfinanceindia','#taxseason','#financetips','#tamilnadu','#moneymatters','#filetaxes','#smartfinance','#coimbatore','#financialliteracy','#v2sfinassist'],
+ cta:'Talk to us', link:'wa.me/919150000340',
+ time:'8:00 AM IST', rationale:'Deadline-day morning — timely reminders get high saves & shares; relevant across platforms.',
+ freq:'Post 1 of 5 next week (month close)', goal:'Engagement / Relevance',
+ metrics:'Saves + shares + tags. Topical utility posts spread fastest — expect your best July reach.',
+ protip:'Keep the "confirm with your advisor" line — it keeps the post accurate even if the deadline shifts.'},
+
+/* ===================== AUGUST ===================== */
+{id:'A1',date:'Sat, Aug 1, 2026',m:'Aug',d:1,dow:6,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"OD vs CC — what\'s the difference?" (working-capital explainer)',
+ style:'Comparison infographic — Overdraft vs Cash Credit, two clean columns.',
+ scene:'Vector two-column card; bank-account icon vs stock/inventory icon. White bg, teal headers.',
+ pal:'tealnavy', comp:'Symmetrical columns, header band, CTA base.',
+ overlay:'"OVERDRAFT vs CASH CREDIT — which working-capital limit fits you?"',
+ design:'1080×1080 · white bg · teal headers · gold divider.',
+ caption:`"OD or CC?" — if that sounds confusing, here's the plain-English version 👇\n\n🏦 OVERDRAFT (OD)\n• Borrow against your account / assets\n• Pay interest only on what you use\n• Great for flexible, short gaps\n\n📦 CASH CREDIT (CC)\n• Limit set against your stock / receivables\n• Ideal for ongoing inventory cycles\n• Perfect for traders &amp; manufacturers\n\nWith V2S, OD/CC limits go up to ₹10 Cr — and we'll help you pick the right one, free of charge.\n\n💾 Save this. 📲 Confused? DM "WC" and we'll guide you.`,
+ first:'OD or CC — which suits your business? Tell us below 👇',
+ tags:['#overdraft','#cashcredit','#workingcapital','#odcc','#businessfinance','#smefinance','#financetips','#workingcapitalloan','#financialliteracy','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#businessloan','#tradefinance','#loanbasics','#smartfinance','#v2sfinassist'],
+ cta:'DM "WC"', link:'wa.me/919150000340',
+ time:'10:30 AM IST', rationale:'Saturday morning — comparison explainers earn weekend saves; strong on LinkedIn.',
+ freq:'Post 1 of 5 this week', goal:'Saves / Authority',
+ metrics:'Save rate + "WC" DMs. Demystifying jargon = trust + qualified leads.',
+ protip:'Open August with education — it positions V2S as the helpful expert before the festive push later in the month.'},
+
+{id:'A2',date:'Mon, Aug 3, 2026',m:'Aug',d:3,dow:1,plat:'Instagram · Facebook',type:'Seasonal',seas:'🌾',
+ concept:'Aadi Perukku greetings — prosperity, water & new beginnings for your business.',
+ style:'Festive greeting card. River/water + greenery motif in Aadi tones, warm and auspicious.',
+ scene:'Vector of flowing water / kolam / turmeric-lemon motifs; "Aadi Perukku Nalvazhthukkal" lettering.',
+ pal:'festred', comp:'Greeting centred, brand lockup discreet at base.',
+ overlay:'"ஆடிப்பெருக்கு நல்வாழ்த்துக்கள் · Happy Aadi Perukku".',
+ design:'1080×1080 · warm green+gold · festive but elegant · small logo.',
+ caption:`Happy Aadi Perukku! 🌾💧\n\nJust as the rivers rise and bring abundance, may this Aadi fill your home and your business with prosperity, growth and good fortune.\n\nAt V2S Fin Assist, we believe every new season is a chance to grow — and when you're ready to take your business forward, our team will be right here to support you.\n\nWishing you and your family a blessed Aadi Perukku from all of us. 🙏\n\n❤️ Tag someone you're wishing a prosperous Aadi.`,
+ first:'ஆடிப்பெருக்கு நல்வாழ்த்துக்கள்! 🌾 May abundance flow your way. #aadiperukku',
+ tags:['#aadiperukku','#aadiperukku2026','#tamilfestival','#prosperity','#tamilnadu','#aadimonth','#festivalwishes','#coimbatore','#tamilculture','#blessings','#newbeginnings','#tamilfestivals','#southindianfestival','#abundance','#localbusiness','#festiveseason','#v2sfinassist'],
+ cta:'Tag &amp; share', link:'v2sfinassist.in',
+ time:'8:30 AM IST', rationale:'Festival morning — greetings get peak shares early in the day.',
+ freq:'Post 2 of 5 this week', goal:'Relevance / Reach',
+ metrics:'Shares + tags drive reach. Festival posts are about goodwill, not selling — keep it warm.',
+ protip:'Confirm the exact Aadi Perukku date on the Tamil panchangam the week before — festival dates shift yearly.'},
+
+{id:'A3',date:'Tue, Aug 4, 2026',m:'Aug',d:4,dow:2,plat:'Instagram · Facebook',type:'Product',
+ concept:'Working Capital (OD & CC) spotlight — keep your business running, up to ₹10 Cr.',
+ style:'Momentum product card. A busy, thriving business scene (shop floor / loading goods).',
+ scene:'Photo of an active business — goods moving, staff working. Navy info bar with the limit.',
+ pal:'navygold', comp:'Activity upper, info bar lower.',
+ overlay:'"WORKING CAPITAL — OD &amp; CC up to ₹10 Crore."',
+ design:'1080×1080 · energetic photo · navy bar · gold figure.',
+ caption:`Healthy cash flow is the heartbeat of every business. 💓\n\nWhen orders are flowing but cash is tied up in stock and receivables, a V2S Fin Assist working-capital limit keeps you moving:\n• OD &amp; CC facilities up to ₹10 Cr\n• Pay interest only on what you use\n• Flexible, cycle-friendly limits\n\nNo more turning down orders because cash is stuck.\n\n📲 Want a working-capital limit before the festive rush? DM us "WORKING".`,
+ first:'Festive season is coming — is your cash flow ready? 👇 #workingcapital',
+ tags:['#workingcapitalloan','#odcc','#cashflow','#businessfunding','#workingcapital','#smefinance','#coimbatorebusiness','#tirupurbusiness','#businessloan','#tamilnadubusiness','#msmeindia','#tradefinance','#businessgrowth','#financialsolutions','#festivefunding','#cashcredit','#v2sfinassist'],
+ cta:'DM "WORKING"', link:'wa.me/919150000340',
+ time:'7:00 PM IST', rationale:'Tuesday evening — pre-festive working-capital framing starts the August conversion build.',
+ freq:'Post 3 of 5 this week', goal:'Conversions',
+ metrics:'DMs + saves from owners prepping for festive demand. Time-link the CTA to urgency.',
+ protip:'Start seeding "festive season is coming" now — you\'ll convert these warm leads in late August.'},
+
+{id:'A4',date:'Thu, Aug 6, 2026',m:'Aug',d:6,dow:4,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Customer testimonial — Arun, business loan ("flawless, timely, smooth").',
+ style:'Quote-card testimonial (matches J9 template for series consistency).',
+ scene:'Navy quote card, gold quote mark, ★★★★★, initials monogram if no photo.',
+ pal:'goldcream', comp:'Quote centred, attribution + stars below.',
+ overlay:'★★★★★ + quote + "— Arun".',
+ design:'1080×1080 · navy bg · gold quote mark · consistent testimonial layout.',
+ caption:`Another happy V2S customer 💬\n\n"I got a business loan from V2S Fin Assist. The coordination and responses from the representatives were flawless, timely and very smooth." — Arun, Business Loan customer ⭐⭐⭐⭐⭐\n\nFlawless. Timely. Smooth. That's how funding should feel — and it's what we aim for with every single customer.\n\nYour business deserves that same experience.\n\n📲 Start yours: WhatsApp 919150000340.`,
+ first:'Thank you, Arun! 🙏 Stories like yours keep us going. #v2sfinassist',
+ tags:['#customerreview','#testimonial','#happycustomer','#businessloan','#5starservice','#trustedlender','#coimbatorebusiness','#clientlove','#financialservices','#smefinance','#realstories','#tamilnadubusiness','#loanindia','#customerfirst','#businessloancoimbatore','#wordofmouth','#v2sfinassist'],
+ cta:'Start yours', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — proof content converts during decision hours; LinkedIn-friendly.',
+ freq:'Post 4 of 5 this week', goal:'Trust',
+ metrics:'Saves + DM enquiries citing the review. Track testimonials → conversations.',
+ protip:'Rotate a fresh testimonial every ~10 days so proof stays varied across the two months.'},
+
+{id:'A5',date:'Fri, Aug 7, 2026',m:'Aug',d:7,dow:5,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"5 signs it\'s the right time to take a business loan."',
+ style:'Numbered-list infographic — 5 signs with simple icons.',
+ scene:'Vector checklist with 5 short signs; clean white, teal numbers, gold ticks.',
+ pal:'tealnavy', comp:'Vertical numbered list, header, CTA base.',
+ overlay:'"5 SIGNS it\'s time to take a business loan."',
+ design:'1080×1080 · white bg · teal numbers · gold accents.',
+ caption:`Wondering if it's the right time to borrow? Watch for these 5 signs 👇\n\n1️⃣ You're turning down orders because cash is tight\n2️⃣ A machine/upgrade would clearly boost output\n3️⃣ Stock runs out before sales slow down\n4️⃣ Suppliers offer a discount for bulk/early payment\n5️⃣ You're ready to expand to a new location\n\nIf you nodded at even one — a smart, well-timed loan could pay for itself.\n\n💾 Save this. 📲 Want a free assessment? DM "READY".`,
+ first:'How many of these 5 sound like you right now? 👇',
+ tags:['#businessloantips','#whentoborrow','#businessgrowth','#smefinance','#financetips','#businessfunding','#entrepreneurtips','#smeindia','#financialliteracy','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#businessloan','#growthcapital','#smartfinance','#businesstips','#v2sfinassist'],
+ cta:'DM "READY"', link:'wa.me/919150000340',
+ time:'7:30 PM IST', rationale:'Friday evening — reflective "is it time?" content suits week-end planning.',
+ freq:'Post 5 of 5 this week', goal:'Saves / Leads',
+ metrics:'Saves + "READY" DMs = high-intent. These are your warmest education-driven leads.',
+ protip:'Reply to each "READY" with a single qualifying question to move straight into a consultation.'},
+
+{id:'A6',date:'Sat, Aug 8, 2026',m:'Aug',d:8,dow:6,plat:'Instagram · Facebook',type:'Product',
+ concept:'Loan Against Receivables — funding based on your card/credit sales.',
+ style:'Modern fintech-style card. A card-swipe/POS machine motif turning into cash.',
+ scene:'Vector POS terminal → rupee flow. Navy info bar. Clean and contemporary.',
+ pal:'navygold', comp:'POS-to-cash flow centred, info bar bottom.',
+ overlay:'"LOAN AGAINST RECEIVABLES — your card sales = your credit."',
+ design:'1080×1080 · navy bg · gold flow · modern icons.',
+ caption:`Run a shop, restaurant or store with steady card swipes? Your sales can fund your growth. 💳➡️💰\n\nWith a Loan Against Receivables, V2S Fin Assist offers funding based on your credit-card usage / sales history — no traditional collateral needed.\n\nPerfect for retailers, F&B outlets and businesses with regular card transactions who want quick, sales-linked funding.\n\n✅ Based on your real sales\n✅ Minimal hassle\n✅ Repay as you earn\n\n📲 Swipe-based business? DM us "SALES".`,
+ first:'Steady card sales = a funding opportunity most owners miss. 👀 #v2sfinassist',
+ tags:['#loanagainstreceivables','#merchantfinance','#posloan','#retailfunding','#cardsales','#smefinance','#restaurantfinance','#businessfunding','#workingcapital','#coimbatorebusiness','#tamilnadubusiness','#retailbusiness','#quickfunding','#fintechindia','#businessloan','#salesfinance','#v2sfinassist'],
+ cta:'DM "SALES"', link:'wa.me/919150000340',
+ time:'10:30 AM IST', rationale:'Weekend morning — retail/F&B owners (often busy weekdays) scroll Saturday mornings.',
+ freq:'Post 1 of 5 next week', goal:'Awareness / Conversions',
+ metrics:'DMs from retail/F&B. A lesser-known product = differentiation; track new-audience reach.',
+ protip:'Target restaurants, salons and retail stores specifically — they have the steady card sales this fits.'},
+
+{id:'A7',date:'Tue, Aug 11, 2026',m:'Aug',d:11,dow:2,plat:'Instagram · Facebook',type:'Community',
+ concept:'Branch pride — "10 branches, real local teams" (spotlight 2–3 cities).',
+ style:'Branch-grid card. Small framed photos/icons of branch cities with a warm headline.',
+ scene:'Grid of city name-cards (Coimbatore HQ, Tirupur, Madurai...) on navy; one or two real branch photos if available.',
+ pal:'navygold', comp:'Grid of cities, headline top, CTA base.',
+ overlay:'"FROM COIMBATORE TO PONDICHERRY — a local team near you."',
+ design:'1080×1080 · navy bg · gold city cards · clean grid.',
+ caption:`We grew from Coimbatore — but we never forgot what local means. 📍\n\nToday V2S Fin Assist has 10 branches: Coimbatore (HQ), Tirupur, Madurai, Chennai, Hosur, Trichy, Salem, Vellore and Pondicherry — each with a team that knows your area and your needs.\n\nNeed funding? You don't have to navigate it alone or online-only. Walk into the branch nearest you and talk to a real person.\n\n🏦 Find your branch on our site, or WhatsApp us anytime.\n📲 919150000340`,
+ first:'Which city should we spotlight next? Comment yours 👇 #coimbatore #madurai',
+ tags:['#localbusiness','#branchnearyou','#coimbatore','#tirupur','#madurai','#chennai','#salem','#trichy','#vellore','#pondicherry','#tamilnadu','#financenearme','#communityfirst','#southindia','#tamilnadubusiness','#loannearme','#v2sfinassist'],
+ cta:'Find your branch', link:'v2sfinassist.in/contact.php',
+ time:'7:00 PM IST', rationale:'Tuesday evening — local pride posts earn strong regional engagement.',
+ freq:'Post 2 of 5 this week', goal:'Connection / Reach',
+ metrics:'City-tag comments + local shares. Regional reach is the win, not vanity follows.',
+ protip:'Run this as a mini-series — feature one branch in detail each month to keep local audiences engaged.'},
+
+{id:'A8',date:'Wed, Aug 12, 2026',m:'Aug',d:12,dow:3,plat:'Instagram · Facebook',type:'Engagement',
+ concept:'"This or That" — Grow with savings vs grow with smart credit?',
+ style:'Versus engagement card. Two bold halves: "SAVINGS" vs "SMART CREDIT".',
+ scene:'Split design, each side iconographic (piggy bank vs upward arrow). "Comment your pick".',
+ pal:'tealnavy', comp:'50/50 versus split, prompt at base.',
+ overlay:'"GROW WITH SAVINGS or GROW WITH SMART CREDIT? 🤔"',
+ design:'1080×1080 · two-tone split · big VS · prompt strip.',
+ caption:`The big debate every business owner faces 👇\n\n🐷 Wait, save up, then expand\n— vs —\n📈 Use smart credit to grow NOW and repay as you earn\n\nThere's no single right answer — it depends on your goals, your margins and your timing. But waiting too long can also mean missing the moment.\n\nWhich side are you on? Comment 🐷 or 📈 — we'll share when each one makes the most sense.\n\n(And if you want to talk it through, that's free with us.)`,
+ first:'🐷 or 📈 — drop yours below 👇 No wrong answers!',
+ tags:['#businessgrowth','#smartfinance','#savingsvscredit','#thisorthat','#entrepreneurmindset','#smefinance','#businesstips','#financialdecisions','#businessloan','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#growthmindset','#moneymatters','#businessdebate','#financetips','#v2sfinassist'],
+ cta:'Comment 🐷 or 📈', link:'wa.me/919150000340',
+ time:'1:00 PM IST', rationale:'Lunch-window engagement — quick binary choice drives comment volume.',
+ freq:'Post 3 of 5 this week', goal:'Comments',
+ metrics:'Comment count — aim 40+. Reply taking a balanced view to keep the thread alive.',
+ protip:'Don\'t hard-sell credit here — a balanced take earns more trust and more genuine replies.'},
+
+{id:'A9',date:'Thu, Aug 13, 2026',m:'Aug',d:13,dow:4,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Milestone — "10,000+ happy customers and counting." (gratitude post)',
+ style:'Celebration stat card. Confetti-light navy card, gold "10,000+", warm thank-you tone.',
+ scene:'Typographic hero with subtle gold confetti; "thank you" in the design.',
+ pal:'goldcream', comp:'Big numeral centred, thank-you line below.',
+ overlay:'"10,000+ HAPPY CUSTOMERS — thank you for trusting us."',
+ design:'1080×1080 · navy bg · gold numeral + confetti · white text.',
+ caption:`10,000+ reasons to be grateful. 🙏✨\n\nThat's how many customers across Tamil Nadu, Karnataka, Kerala and Pondicherry have trusted V2S Fin Assist with their business and personal goals — and we don't take a single one for granted.\n\nEvery loan is someone's dream taking a step forward. Thank you for letting us be part of yours.\n\nHere's to the next 10,000. 💛\n\n💬 If we've helped you, drop a ❤️ below — it means the world.`,
+ first:'From all of us at V2S — thank you. 🙏 Here\'s to the next 10,000! #v2sfinassist',
+ tags:['#10000customers','#thankyou','#milestone','#happycustomers','#gratitude','#trustedlender','#coimbatorefinance','#financialservices','#community','#tamilnadubusiness','#customerlove','#businessloan','#celebratingyou','#southindia','#successstory','#smefinance','#v2sfinassist'],
+ cta:'Drop a ❤️', link:'v2sfinassist.in',
+ time:'9:30 AM IST', rationale:'Mid-week morning — gratitude milestones get high engagement & shares.',
+ freq:'Post 4 of 5 this week', goal:'Trust / Reach',
+ metrics:'Comments (❤️) + shares. Gratitude posts boost sentiment and bring quiet customers out.',
+ protip:'Reply to every ❤️ with a genuine thank-you — it turns passive followers into vocal advocates.'},
+
+{id:'A10',date:'Sat, Aug 15, 2026',m:'Aug',d:15,dow:6,plat:'Instagram · Facebook · LinkedIn',type:'Seasonal',seas:'🇮🇳',
+ concept:'Independence Day — "Financial freedom for your business." (flagship hook)',
+ style:'Patriotic-premium card. Tricolour accents done tastefully with navy/gold; Ashoka-chakra-inspired motif (subtle, respectful).',
+ scene:'Elegant tricolour ribbon/flag motif + "Financial Freedom" headline. Dignified, not gaudy.',
+ pal:'freedom', comp:'Flag motif top, headline centre, brand lockup base.',
+ overlay:'"FINANCIAL FREEDOM for your business · Happy Independence Day 🇮🇳".',
+ design:'1080×1080 · tricolour accents · navy base · gold "freedom" word.',
+ caption:`Happy Independence Day, India! 🇮🇳\n\n79 years of freedom — and the journey continues, including the freedom to build, grow and dream bigger.\n\nAt V2S Fin Assist, we believe every entrepreneur deserves financial freedom: the freedom to seize an opportunity, upgrade, expand, and not be held back by a temporary cash gap.\n\nThis Independence Day, here's to YOUR financial independence. We're proud to help businesses across Tamil Nadu move forward, fearlessly.\n\n🧡🤍💚 Wishing you and your family a proud Independence Day.\n\n💬 Tag a business owner whose journey inspires you.`,
+ first:'Jai Hind! 🇮🇳 Here\'s to financial freedom for every Indian business. #independenceday',
+ tags:['#independenceday','#independenceday2026','#financialfreedom','#jaihind','#proudindian','#79thindependenceday','#harghartiranga','#businessfreedom','#entrepreneurindia','#coimbatore','#tamilnadu','#azadi','#financialindependence','#makeinindia','#smeindia','#freedomtogrow','#v2sfinassist'],
+ cta:'Tag &amp; share', link:'v2sfinassist.in',
+ time:'8:00 AM IST', rationale:'National holiday morning — patriotic posts peak early; the "financial freedom" tie-in is your strongest August hook.',
+ freq:'Post 5 of 5 this week', goal:'Reach / Brand love',
+ metrics:'Shares + tags + reach — this should be a top-3 post of the two months. Keep it dignified.',
+ protip:'Handle the tricolour respectfully (correct colours/proportions). This single post can earn your widest reach — make the design crisp.'},
+
+{id:'A11',date:'Mon, Aug 17, 2026',m:'Aug',d:17,dow:1,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"4 quick ways to improve your loan eligibility."',
+ style:'Tip-card infographic — 4 actionable tips with icons.',
+ scene:'Vector 4-tip layout, clean white, teal numbers, gold ticks.',
+ pal:'tealnavy', comp:'2×2 or vertical 4-tip grid, header, CTA.',
+ overlay:'"4 ways to BOOST your loan eligibility."',
+ design:'1080×1080 · white bg · teal/gold · navy text.',
+ caption:`Want a smoother "yes" on your next loan? Try these 4 quick wins 👇\n\n1️⃣ Keep your credit score healthy (pay EMIs on time)\n2️⃣ Maintain clean, consistent bank statements\n3️⃣ File your ITR regularly — proof of income matters\n4️⃣ Lower existing high-interest debt before applying\n\nSmall habits today = faster approvals tomorrow.\n\nAnd remember — our team guides you through eligibility for free, so you apply with confidence.\n\n💾 Save this checklist. 📲 DM "ELIGIBLE" for a quick check.`,
+ first:'Which of these 4 will you work on first? 👇 Save it 📌',
+ tags:['#loaneligibility','#creditscore','#financetips','#loantips','#financialliteracy','#smartborrowing','#businessfinance','#personalfinanceindia','#moneytips','#coimbatorebusiness','#tamilnadu','#loanapproval','#financeeducation','#smefinance','#improvecredit','#smartfinance','#v2sfinassist'],
+ cta:'DM "ELIGIBLE"', link:'wa.me/919150000340',
+ time:'10:00 AM IST', rationale:'Monday morning — actionable tips set a productive week-opener tone; saves well.',
+ freq:'Post 1 of 5 this week', goal:'Saves / Leads',
+ metrics:'Saves + "ELIGIBLE" DMs. High-utility = high save rate; convert DMs into checks.',
+ protip:'Pair this with your earlier credit-score post in a highlight called "Get Loan-Ready".'},
+
+{id:'A12',date:'Tue, Aug 18, 2026',m:'Aug',d:18,dow:2,plat:'Instagram · Facebook',type:'Product',
+ concept:'Business loans for women entrepreneurs — fund her vision.',
+ style:'Empowering product card. A confident woman entrepreneur in her business setting.',
+ scene:'Photo of a woman running her shop/boutique/workshop, smiling, capable. Navy info bar.',
+ pal:'navygold', comp:'Subject upper two-thirds, info bar lower.',
+ overlay:'"BUSINESS LOANS FOR WOMEN — fund your vision."',
+ design:'1080×1080 · warm, empowering photo · navy bar · gold CTA.',
+ caption:`To every woman building a business — we see you, and we back you. 💪\n\nV2S Fin Assist arranges business loans for women entrepreneurs running a successful business for as little as 6 months — no collateral needed, up to ₹1 Crore.\n\nWhether it's your boutique, salon, food venture, or trading business, the funds are there to help you grow on your terms.\n\n✅ No collateral options\n✅ Simple process, local support\n✅ Built around your goals\n\n👩‍💼 Ready to scale? DM us "HERLOAN" and let's make it happen.`,
+ first:'Tag a woman entrepreneur who deserves to grow bigger! 👇💛 #womenentrepreneurs',
+ tags:['#womenentrepreneurs','#womeninbusiness','#businessloanforwomen','#womenempowerment','#femalefounders','#smefinance','#womenwhohustle','#coimbatorebusiness','#tamilnadubusiness','#nocollateralloan','#businessloan','#shemeansbusiness','#womenpower','#ladybosses','#entrepreneurindia','#fundher','#v2sfinassist'],
+ cta:'DM "HERLOAN"', link:'wa.me/919150000340',
+ time:'7:00 PM IST', rationale:'Tuesday evening — empowering content shares well and reaches women-led communities.',
+ freq:'Post 2 of 5 this week', goal:'Conversions / Reach',
+ metrics:'Tags + DMs ("HERLOAN"). This often over-performs on shares — watch reach beyond followers.',
+ protip:'If you have a real woman customer who\'d share her story, that\'s your highest-impact follow-up post.'},
+
+{id:'A13',date:'Wed, Aug 19, 2026',m:'Aug',d:19,dow:3,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Bank & NBFC tie-ups — "many partners, best rates, one trusted team."',
+ style:'Partnership trust card. Abstract "network/handshake" motif; mention of bank & NBFC tie-ups.',
+ scene:'Vector network of connected nodes / handshake icon in gold on navy. (Avoid showing partner logos unless cleared.)',
+ pal:'navygold', comp:'Network motif centred, claim above, CTA below.',
+ overlay:'"TIE-UPS WITH LEADING BANKS &amp; NBFCs = the best deal for YOU."',
+ design:'1080×1080 · navy bg · gold network lines · clean type.',
+ caption:`Why work with V2S instead of going bank-to-bank yourself? Simple. 🤝\n\nWe have tie-ups with numerous leading banks and NBFCs — so instead of you chasing options one by one, we compare and bring you reliable loans at competitive rates with flexible repayment.\n\nOne conversation with us = access to many lenders. And our service is free to you.\n\nThat's less running around, better terms, and a team that fights for your file.\n\n📲 Let us find your best option — WhatsApp 919150000340.`,
+ first:'One team. Many lenders. The best deal for you. 🤝 #v2sfinassist',
+ tags:['#bankpartnerships','#nbfc','#bestloanrates','#financialservices','#loanagainst','#trustedlender','#businessloan','#smefinance','#coimbatorefinance','#tamilnadubusiness','#competitiverates','#loanindia','#financialsolutions','#manylenders','#businessfinance','#smartborrowing','#v2sfinassist'],
+ cta:'Find your best option', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — the "we do the legwork" value prop lands during work hours; strong on LinkedIn.',
+ freq:'Post 3 of 5 this week', goal:'Trust / Conversions',
+ metrics:'DMs + profile visits. This explains your model — track whether it lifts enquiry quality.',
+ protip:'Only show partner bank logos if you have explicit permission; otherwise keep it to an abstract network design.'},
+
+{id:'A14',date:'Fri, Aug 21, 2026',m:'Aug',d:21,dow:5,plat:'Instagram · Facebook',type:'Seasonal',seas:'🪔',
+ concept:'Varalakshmi Vratham — blessings of prosperity for your home & business.',
+ style:'Auspicious festive card. Lakshmi-inspired gold + red motifs (lamp, lotus, kalasham), elegant.',
+ scene:'Vector of a decorated kalasham / diya / lotus in gold on a rich warm background; respectful and premium.',
+ pal:'festred', comp:'Festive motif centred, greeting above, small logo base.',
+ overlay:'"வரலட்சுமி விரத நல்வாழ்த்துக்கள் · Happy Varalakshmi Vratham".',
+ design:'1080×1080 · gold + deep red · diya/lotus motif · elegant lettering.',
+ caption:`May Goddess Varalakshmi bless your home and business with health, happiness and prosperity. 🪔🌸\n\nVaralakshmi Vratham reminds us that true wealth is family, well-being and the abundance we build together.\n\nFrom all of us at V2S Fin Assist, we wish you a blessed and prosperous Varalakshmi Vratham. And whenever you're ready to turn your prosperity into growth, we'll be honoured to support you. 🙏\n\n💛 Tag your family and share the blessings.`,
+ first:'வரலட்சுமி விரத நல்வாழ்த்துக்கள்! 🪔 May abundance be yours. #varalakshmivratham',
+ tags:['#varalakshmivratham','#varalakshmipooja','#varalakshmivratham2026','#prosperity','#goddesslakshmi','#tamilfestival','#festivalwishes','#blessings','#tamilnadu','#coimbatore','#wealthandprosperity','#southindianfestival','#tamilculture','#auspiciousday','#festiveseason','#abundance','#v2sfinassist'],
+ cta:'Tag &amp; share', link:'v2sfinassist.in',
+ time:'7:00 AM IST', rationale:'Festival morning (puja hours) — devotional greetings get peak early-morning shares.',
+ freq:'Post 4 of 5 this week', goal:'Relevance / Reach',
+ metrics:'Shares + tags. Wealth-goddess theme is a natural, tasteful fit for a finance brand.',
+ protip:'⚠️ Confirm the exact date on the Tamil panchangam — 2026 sources vary (around Aug 21–28). Schedule once the local date is verified.'},
+
+{id:'A15',date:'Sat, Aug 22, 2026',m:'Aug',d:22,dow:6,plat:'Instagram · LinkedIn',type:'Education',
+ concept:'"Worried about EMIs? How to choose the right repayment tenure."',
+ style:'Explainer with a simple EMI/tenure see-saw graphic (short tenure vs long tenure trade-off).',
+ scene:'Vector balance/see-saw: "shorter tenure = higher EMI, less interest" vs "longer tenure = lower EMI, more interest". Clean.',
+ pal:'tealnavy', comp:'See-saw centred, two trade-off labels, CTA base.',
+ overlay:'"SHORT vs LONG TENURE — which EMI is right for you?"',
+ design:'1080×1080 · light bg · teal/gold · navy text.',
+ caption:`The right EMI isn't the lowest one — it's the one that fits your cash flow. ⚖️\n\n⏱️ SHORTER tenure → higher EMI, but you pay LESS interest overall\n📅 LONGER tenure → lower EMI, easier monthly, but MORE interest total\n\nThe trick is balance: comfortable monthly payments without overpaying in the long run.\n\nNot sure where your sweet spot is? Download our free EMI Calculator (link in bio) — or let our team work it out with you.\n\n💾 Save this. 📲 DM "EMI" for help.`,
+ first:'Short tenure or long tenure — what do you usually prefer? 👇',
+ tags:['#emi','#emicalculator','#repaymenttenure','#loantips','#financetips','#financialliteracy','#smartborrowing','#personalfinanceindia','#moneymatters','#loanbasics','#businessfinance','#coimbatorebusiness','#tamilnadu','#emitips','#financeeducation','#planyourloan','#v2sfinassist'],
+ cta:'DM "EMI"', link:'v2sfinassist.in',
+ time:'10:30 AM IST', rationale:'Saturday morning — calculator/planning content earns weekend saves; promotes your EMI tool.',
+ freq:'Post 5 of 5 this week', goal:'Saves / Tool downloads',
+ metrics:'Saves + EMI-calculator downloads. Tie this to the free Excel download you already offer.',
+ protip:'Drive people to your existing free EMI-calculator Excel sheet — it\'s a great soft lead magnet.'},
+
+{id:'A16',date:'Mon, Aug 24, 2026',m:'Aug',d:24,dow:1,plat:'Instagram · Facebook',type:'Product',
+ concept:'Festive-season stocking — "Fund your festive inventory before the rush."',
+ style:'Festive-commerce product card. Shelves stocking up / festive packaging, warm and busy.',
+ scene:'Photo of a shop stocking festive inventory or a warehouse loading. Navy info bar; "festive funding" framing.',
+ pal:'navygold', comp:'Stock/shop upper, info bar lower.',
+ overlay:'"FESTIVE SEASON IS COMING — fund your stock now."',
+ design:'1080×1080 · warm festive photo · navy bar · gold CTA.',
+ caption:`The festive rush is almost here — and the businesses that stock up early win it. 🎉📦\n\nGanesh Chaturthi, Onam, Navaratri, Diwali — demand is about to spike. Don't let limited cash mean limited stock.\n\nV2S Fin Assist short-term &amp; working-capital funding gets you festive-ready:\n• Stock up now, repay as sales roll in\n• Funds in about 5 working days\n• No-collateral options available\n\n🛍️ Beat the rush. DM us "FESTIVE" and let's get your shelves ready.`,
+ first:'Festive season = your biggest sales window. Are you stocked? 👇 #festivebusiness',
+ tags:['#festiveseason','#festivefunding','#inventoryfinance','#workingcapital','#shopowners','#retailbusiness','#stockup','#smefunding','#businessloan','#coimbatorebusiness','#tamilnadubusiness','#onam','#ganeshchaturthi','#festivesales','#cashflow','#quickfunding','#v2sfinassist'],
+ cta:'DM "FESTIVE"', link:'wa.me/919150000340',
+ time:'10:00 AM IST', rationale:'Monday morning — owners plan the week; early festive-stock framing creates urgency.',
+ freq:'Post 1 of 4 this week', goal:'Conversions',
+ metrics:'DMs ("FESTIVE") from retailers. This is timed-urgency — respond same day.',
+ protip:'Mention Onam too — you serve Kerala, and Kerala businesses stock heavily for it in late August.'},
+
+{id:'A17',date:'Tue, Aug 25, 2026',m:'Aug',d:25,dow:2,plat:'Instagram · Facebook · LinkedIn',type:'Proof',
+ concept:'Customer testimonial — George David, business loan ("served many purposes, highly recommend").',
+ style:'Quote-card testimonial (series-consistent with J9 / A4).',
+ scene:'Navy quote card, gold quote mark, ★★★★★, monogram.',
+ pal:'goldcream', comp:'Quote centred, attribution below.',
+ overlay:'★★★★★ + quote + "— George David".',
+ design:'1080×1080 · navy bg · gold quote mark · consistent layout.',
+ caption:`Trust, in our customers' own words 💬\n\n"I got a business loan from V2S Fin Assist. It served a lot of purposes for my business and I'm very grateful. Their customer service is excellent — I'd highly recommend them to anyone looking for financial assistance." — George David ⭐⭐⭐⭐⭐\n\n"Highly recommend" — three words we work hard to earn, every single day.\n\nReady to write your own success story?\n\n📲 wa.me/919150000340`,
+ first:'Thank you, George! 🙏 Recommendations like yours mean everything. #v2sfinassist',
+ tags:['#customertestimonial','#happycustomer','#businessloan','#customerreview','#5starservice','#trustedlender','#highlyrecommended','#coimbatorebusiness','#clientlove','#financialservices','#smefinance','#realstories','#tamilnadubusiness','#businessloancoimbatore','#customerfirst','#loanindia','#v2sfinassist'],
+ cta:'Start your story', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — third testimonial reinforces trust ahead of the month-end CTA.',
+ freq:'Post 2 of 4 this week', goal:'Trust',
+ metrics:'Saves + DMs. By now the testimonial series should be visibly building credibility.',
+ protip:'Group all three testimonials (Sathish, Arun, George) into a "Reviews" highlight after posting.'},
+
+{id:'A18',date:'Wed, Aug 26, 2026',m:'Aug',d:26,dow:3,plat:'Instagram · Facebook',type:'Engagement',
+ concept:'Fill-in-the-blank — "My business would grow faster if I had funds for ____."',
+ style:'Prompt engagement card. Big blank line, inviting handwriting-style fill-in feel.',
+ scene:'Bold prompt with a visible blank "______" line; encourage comment + DM.',
+ pal:'tealnavy', comp:'Prompt centred, blank line prominent, comment cue.',
+ overlay:'"My business would grow faster if I had funds for ______."',
+ design:'1080×1080 · clean bg · big prompt type · gold blank line.',
+ caption:`Finish this sentence 👇\n\n"My business would grow faster if I had funds for ______."\n\nNew machinery? More stock? A second location? Better marketing? Hiring? 🤔\n\nDrop your answer in the comments — we read every one. And if funding that goal is the next step, that's exactly what we're here for (our guidance is free, no pressure).\n\nYour growth starts with naming the goal. So… fill in the blank! ✍️`,
+ first:'We\'re reading every reply 👀 What would YOU fund first? 👇',
+ tags:['#businessgrowth','#fillintheblank','#entrepreneurlife','#smegoals','#businessfunding','#smeindia','#growyourbusiness','#businessdreams','#coimbatorebusiness','#tamilnadubusiness','#msmeindia','#businessloan','#fundyourdream','#smallbusinessindia','#engagement','#businessgoals','#v2sfinassist'],
+ cta:'Fill in the blank', link:'wa.me/919150000340',
+ time:'1:00 PM IST', rationale:'Lunch-window — open-ended prompts surface real needs (and warm leads) in the comments.',
+ freq:'Post 3 of 4 this week', goal:'Comments / DMs',
+ metrics:'Comment count + the goals people name — pure lead-gen gold. Reply to each with a helpful nudge.',
+ protip:'Every answer is a sales signal. DM the most specific commenters with a tailored option.'},
+
+{id:'A19',date:'Thu, Aug 27, 2026',m:'Aug',d:27,dow:4,plat:'Instagram · Facebook · LinkedIn',type:'Education',
+ concept:'Differentiator — "Why our service is FREE to you." (unique trust angle)',
+ style:'Bold statement card. Big "₹0" with "our service to you" — surprising, trust-building.',
+ scene:'Typographic hero: huge gold "₹0", supporting explanation. Clean navy.',
+ pal:'goldcream', comp:'Giant ₹0 centred, explainer below, CTA base.',
+ overlay:'"OUR SERVICE FEE TO YOU? ₹0."',
+ design:'1080×1080 · navy bg · oversized gold ₹0 · white explainer.',
+ caption:`Here's something that surprises a lot of people 👇\n\nV2S Fin Assist arranges your loan — comparing banks &amp; NBFCs, handling paperwork, guiding you start to finish — and our service is FREE to you. ₹0. 🙌\n\nNo consultation charges. No hidden "processing help" fees from us. Just honest support to get you the right loan at the right rate.\n\nWhy? Because we'd rather earn your trust (and your next referral) than a quick fee.\n\n💾 Save this. 📲 Got questions? Ask us anything — also free: 919150000340.`,
+ first:'Yes, really — ₹0 for our help. 🙌 Surprised? Save &amp; share this. 📌',
+ tags:['#freeservice','#noheddenfees','#transparentfinance','#honestlending','#financialservices','#trustedlender','#loanguide','#businessloan','#smefinance','#coimbatorebusiness','#tamilnadubusiness','#customerfirst','#nocatch','#financetips','#loanindia','#valueformoney','#v2sfinassist'],
+ cta:'Ask us anything', link:'wa.me/919150000340',
+ time:'9:30 AM IST', rationale:'Mid-week morning — a strong differentiator lands well before the month-end conversion push.',
+ freq:'Post 4 of 4 this week', goal:'Trust / Saves',
+ metrics:'Saves + shares (the "₹0" surprise gets reshared). This is a powerful trust + conversion bridge.',
+ protip:'This is one of your most under-used selling points — repeat it once a month in different formats.'},
+
+{id:'A20',date:'Sat, Aug 29, 2026',m:'Aug',d:29,dow:6,plat:'Instagram · Facebook · LinkedIn',type:'Seasonal',seas:'🚀',
+ concept:'Month-end CTA — "Festive season is coming. Get funded in 5 days. Apply now."',
+ style:'High-impact promotional close. Bold navy+gold "APPLY NOW", festive-ready energy, clear CTA.',
+ scene:'Strong typographic CTA card with a gold arrow/button graphic; festive sparkle accents. Phone + WhatsApp prominent.',
+ pal:'navygold', comp:'Headline top, benefits middle, big CTA button + contact base.',
+ overlay:'"GET YOUR BUSINESS FUNDED — in about 5 working days. APPLY NOW."',
+ design:'1080×1080 · navy bg · gold CTA button · WhatsApp + phone clearly shown.',
+ caption:`Festive season is around the corner — and the best time to fund your growth is NOW, not when the rush hits. 🚀\n\nWith V2S Fin Assist you get:\n✅ Loans from ₹1 Lakh up to ₹50 Cr (across our range)\n✅ No-collateral options\n✅ Disbursal in about 5 working days\n✅ A trusted local team across 10 branches\n✅ Free, honest guidance start to finish\n\nDon't wait for the season to catch you short. Let's get you festive-ready.\n\n📲 Apply now on WhatsApp: 919150000340\n📞 Or call: 9345655559 / 9865601234\n📍 10 branches across Tamil Nadu &amp; Pondicherry`,
+ first:'Festive-ready funding starts here. 🚀 DM "APPLY" or WhatsApp 919150000340',
+ tags:['#applynow','#businessloan','#festivefunding','#quickloan','#5days','#workingcapital','#nocollateralloan','#coimbatorebusiness','#tirupurbusiness','#tamilnadubusiness','#smefinance','#businessfunding','#easyloans','#loancoimbatore','#getfunded','#festiveseason','#v2sfinassist'],
+ cta:'Apply now', link:'wa.me/919150000340',
+ time:'10:30 AM IST', rationale:'Month-end Saturday — the strongest conversion slot; closes the 2-month arc with a clear ask.',
+ freq:'Post 1 of next week (month close)', goal:'Conversions',
+ metrics:'WhatsApp taps + "APPLY" DMs + calls. This is your hardest CTA — measure it as the month\'s benchmark.',
+ protip:'Consider a modest paid boost on this one to your branch cities — it\'s the post most likely to drive direct enquiries.'}
+];
+
+/* ---------- STATE ---------- */
+const STATUSES = [
+  {k:'todo', e:'📋', label:'Not Started', cls:''},
+  {k:'progress', e:'✏️', label:'In Progress', cls:'st-progress'},
+  {k:'scheduled', e:'🗓', label:'Scheduled', cls:'st-scheduled'},
+  {k:'published', e:'✅', label:'Published', cls:'st-published'},
+  {k:'hold', e:'⏸', label:'On Hold', cls:'st-hold'}
+];
+const LS_KEY='v2s_cal_status_v1';
+let statusMap = {};
+try{ statusMap = JSON.parse(localStorage.getItem(LS_KEY)||'{}'); }catch(e){ statusMap={}; }
+function saveStatus(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(statusMap)); }catch(e){} }
+function getStatus(id){ return statusMap[id]||'todo'; }
+function statusObj(k){ return STATUSES.find(s=>s.k===k)||STATUSES[0]; }
+
+/* ---------- RENDER CALENDAR ---------- */
+const DOW=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function firstDow(month){ return month==='Jul'?3:6; } // Jul 1 2026 = Wed(3); Aug 1 2026 = Sat(6)
+function daysIn(month){ return 31; }
+function postFor(month,day){ return POSTS.find(p=>p.m===month&&p.d===day); }
+
+function buildMonth(elId, month){
+  const el=document.getElementById(elId); el.innerHTML='';
+  DOW.forEach(d=>{ const h=document.createElement('div'); h.className='dow'; h.textContent=d; el.appendChild(h); });
+  const lead=firstDow(month);
+  for(let i=0;i<lead;i++){ const c=document.createElement('div'); c.className='cell empty'; el.appendChild(c); }
+  for(let day=1; day<=daysIn(month); day++){
+    const p=postFor(month,day);
+    const c=document.createElement('div');
+    if(!p){ c.className='cell'; c.innerHTML=`<div class="dnum" style="color:#c2c9d4">${day}</div>`; el.appendChild(c); continue; }
+    const st=statusObj(getStatus(p.id));
+    c.className='cell has '+st.cls;
+    c.style.setProperty('--accent', TYPE_COLORS[p.type]||'var(--navy)');
+    c.innerHTML=`
+      <div class="dnum">${day}</div>
+      ${p.seas?`<span class="seas">${p.seas}</span>`:''}
+      <span class="ctype">${p.type}</span>
+      <div class="cconcept">${p.concept}</div>
+      <button class="status-chip" title="${st.label} — click to change" data-id="${p.id}">${st.e}</button>`;
+    c.addEventListener('click',(e)=>{ if(e.target.classList.contains('status-chip')){ e.stopPropagation(); cycleStatus(p.id); } else { openPost(p.id); } });
+    el.appendChild(c);
+  }
+}
+function cycleStatus(id){
+  const cur=getStatus(id); const idx=STATUSES.findIndex(s=>s.k===cur);
+  statusMap[id]=STATUSES[(idx+1)%STATUSES.length].k; saveStatus();
+  buildMonth('calJul','Jul'); buildMonth('calAug','Aug'); updateProgress();
+  if(currentId===id) renderPanel();
+}
+function setStatus(id,k){ statusMap[id]=k; saveStatus(); buildMonth('calJul','Jul'); buildMonth('calAug','Aug'); updateProgress(); renderPanel(); }
+function resetStatus(){ if(confirm('Reset all post statuses to "Not Started"?')){ statusMap={}; saveStatus(); buildMonth('calJul','Jul'); buildMonth('calAug','Aug'); updateProgress(); } }
+
+function updateProgress(){
+  const total=POSTS.length;
+  const pub=POSTS.filter(p=>getStatus(p.id)==='published').length;
+  document.getElementById('progBar').style.width=(pub/total*100)+'%';
+  document.getElementById('progTxt').textContent=`${pub} of ${total} published`;
+}
+
+/* ---------- PANEL ---------- */
+let currentId=null, currentTab='brief';
+function openPost(id){ currentId=id; currentTab='brief'; document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab==='brief')); renderPanel(); document.getElementById('panel').classList.add('open'); document.getElementById('backdrop').classList.add('open'); document.getElementById('panel').setAttribute('aria-hidden','false'); }
+function closePanel(){ document.getElementById('panel').classList.remove('open'); document.getElementById('backdrop').classList.remove('open'); document.getElementById('panel').setAttribute('aria-hidden','true'); }
+function setTab(t){ currentTab=t; document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===t)); renderPanel(); }
+function navPost(dir){ const i=POSTS.findIndex(p=>p.id===currentId); let n=i+dir; if(n<0)n=POSTS.length-1; if(n>=POSTS.length)n=0; openPost(POSTS[n].id); }
+
+function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function pal(name){ return (PAL[name]||PAL.navygold); }
+
+function renderPanel(){
+  const p=POSTS.find(x=>x.id===currentId); if(!p) return;
+  document.getElementById('pDate').textContent=p.date+'  ·  '+p.plat;
+  document.getElementById('pConcept').textContent=p.concept;
+  const st=statusObj(getStatus(p.id));
+  document.getElementById('pBadges').innerHTML=`<span style="background:${TYPE_COLORS[p.type]}">${p.type}</span><span>🖼 Static · 1080×1080</span><span>${st.e} ${st.label}</span>`;
+  const body=document.getElementById('pBody');
+  let h='';
+  if(currentTab==='brief'){
+    const cols=pal(p.pal);
+    h=`
+    <div class="fld"><div class="lab">Visual style</div><div class="val">${esc(p.style)}</div></div>
+    <div class="fld"><div class="lab">Scene / setup</div><div class="val">${esc(p.scene)}</div></div>
+    <div class="fld"><div class="lab">Composition</div><div class="val">${esc(p.comp)}</div></div>
+    <div class="fld"><div class="lab">Text overlay</div><div class="val">${esc(p.overlay)}</div></div>
+    <div class="fld"><div class="lab">Colour palette</div><div class="swatches">${cols.map(c=>`<i style="background:${c}" title="${c}"></i>`).join('')}</div></div>
+    <div class="fld"><div class="lab">Design specs</div><div class="val">${esc(p.design)}</div></div>
+    <div class="fld"><div class="lab">Status</div><div class="statusrow">${STATUSES.map(s=>`<button class="${s.k===getStatus(p.id)?'on':''}" onclick="setStatus('${p.id}','${s.k}')">${s.e} ${s.label}</button>`).join('')}</div></div>
+    <button class="regen" onclick="regen('${p.id}')">🔄 Regenerate this post</button>`;
+  } else if(currentTab==='copy'){
+    h=`
+    <div class="fld"><div class="lab">Caption (copy-paste ready)</div>
+      <div class="copybox" id="capBox">${esc(p.caption)}</div>
+      <button class="copybtn" onclick="copyTxt(\`${p.caption.replace(/`/g,'\\`')}\`,this)">📋 Copy Caption</button></div>
+    <div class="fld"><div class="lab">First comment</div>
+      <div class="copybox" id="fcBox">${esc(p.first)}</div>
+      <button class="copybtn" onclick="copyTxt(\`${p.first.replace(/`/g,'\\`')}\`,this)">📋 Copy</button></div>
+    <div class="fld"><div class="lab">Hashtags (17)</div>
+      <div class="tags">${p.tags.map((t,i)=>`<span class="${i<5?'niche':''}">${t}</span>`).join('')}</div>
+      <button class="copybtn" onclick="copyTxt('${p.tags.join(' ')}',this)">📋 Copy All Hashtags</button></div>
+    <div class="fld"><div class="lab">CTA / destination</div><div class="val"><b>${esc(p.cta)}</b> → ${esc(p.link)}</div></div>`;
+  } else if(currentTab==='sched'){
+    h=`
+    <div class="fld"><div class="lab">Publish date</div><div class="val" style="font-size:18px;font-weight:700;color:var(--navy)">${esc(p.date)}</div></div>
+    <div class="fld"><div class="lab">Publish time</div><div class="val" style="font-size:22px;font-weight:700;color:var(--navy)">${esc(p.time)}</div></div>
+    <div class="fld"><div class="lab">Why this slot</div><div class="val">${esc(p.rationale)}</div></div>
+    <div class="fld"><div class="lab">Cadence</div><div class="val">${esc(p.freq)} · ~5 posts/week</div></div>
+    <div class="fld"><div class="lab">Best days for V2S</div>
+      <div class="bars">
+        <div class="b"><div class="t"><span>Tuesday</span><span>★★★</span></div><div class="track"><i style="width:92%"></i></div></div>
+        <div class="b"><div class="t"><span>Thursday</span><span>★★★</span></div><div class="track"><i style="width:85%"></i></div></div>
+        <div class="b"><div class="t"><span>Saturday</span><span>★★★</span></div><div class="track"><i style="width:80%"></i></div></div>
+        <div class="b"><div class="t"><span>Monday/Wed/Fri</span><span>★★</span></div><div class="track"><i style="width:65%"></i></div></div>
+      </div></div>
+    <div class="fld"><div class="lab">Best time windows (IST)</div><div class="val">🌅 9–11 AM (working-day browse) · 🌆 7–9 PM (home scroll). Avoid 2–4 PM weekdays.</div></div>`;
+  } else {
+    h=`
+    <div class="fld"><div class="lab">Primary goal</div><div><span class="goalbadge">${esc(p.goal)}</span></div></div>
+    <div class="fld"><div class="lab">Success metrics</div><div class="val">${esc(p.metrics)}</div></div>
+    <div class="fld"><div class="lab">Pro tip</div><div class="protip">💡 ${esc(p.protip)}</div></div>
+    <div class="fld"><div class="lab">Reminder</div><div class="val">Reply to comments within the first hour — early engagement drives reach on every platform.</div></div>`;
+  }
+  body.innerHTML=h;
+}
+function copyTxt(t,btn){ navigator.clipboard.writeText(t).then(()=>{ const o=btn.textContent; btn.textContent='✅ Copied!'; setTimeout(()=>btn.textContent=o,1500); }); }
+function regen(id){ const p=POSTS.find(x=>x.id===id); if(typeof sendPrompt==='function'){ sendPrompt(`Regenerate ${p.date} for V2S Fin Assist — ${p.type} static post. Keep the same publish date and platforms. Give me a completely different concept, caption, visual brief and hashtags.`); } else { alert('Open this calendar inside the chat to regenerate a post.'); } }
+
+/* ---------- CSV ---------- */
+function exportCSV(){
+  const rows=[['Post','Date','Platform','Type','Concept','Publish Time','Status']];
+  POSTS.forEach(p=>{ rows.push([p.id,p.date,p.plat,p.type,p.concept.replace(/"/g,"'"),p.time,statusObj(getStatus(p.id)).label]); });
+  const csv=rows.map(r=>r.map(c=>`"${c}"`).join(',')).join('\n');
+  const blob=new Blob([csv],{type:'text/csv'}); const url=URL.createObjectURL(blob);
+  const a=document.createElement('a'); a.href=url; a.download='v2s-fin-assist-schedule-jul-aug-2026.csv'; a.click(); URL.revokeObjectURL(url);
+}
+
+/* ---------- CHECKLIST ---------- */
+const CHECK=[
+  'Update Instagram & LinkedIn bios using the copy in Section 06',
+  'Set up a link-in-bio page: WhatsApp, each loan page, EMI calculator',
+  'Batch-design all 5 of Week 1\'s static graphics before July 1',
+  'Schedule posts in Meta Business Suite / Buffer / Later',
+  'Save the 17-hashtag set for each content pillar in your notes app',
+  'Block 15 min/day to reply to comments (first hour matters most)',
+  'Confirm festival dates (Aadi Perukku, Varalakshmi) on the Tamil panchangam',
+  'Create a "V2S Content" folder (Drive/Notion) using the 2-month structure',
+  'Get written consent from customers before posting any testimonial photo',
+  'After Week 1: check which post type earned the most saves & DMs, then double down'
+];
+function buildChecklist(){
+  const ul=document.getElementById('checklist'); ul.innerHTML='';
+  let done={}; try{ done=JSON.parse(localStorage.getItem('v2s_check')||'{}'); }catch(e){}
+  CHECK.forEach((c,i)=>{
+    const li=document.createElement('li'); if(done[i]) li.classList.add('done');
+    li.innerHTML=`<input type="checkbox" ${done[i]?'checked':''}> <span>${c}</span>`;
+    li.querySelector('input').addEventListener('change',e=>{ done[i]=e.target.checked; localStorage.setItem('v2s_check',JSON.stringify(done)); li.classList.toggle('done',e.target.checked); });
+    ul.appendChild(li);
+  });
+}
+
+/* ---------- MISC ---------- */
+function toggle(el){ el.classList.toggle('collapsed'); }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closePanel(); if(document.getElementById('panel').classList.contains('open')){ if(e.key==='ArrowLeft')navPost(-1); if(e.key==='ArrowRight')navPost(1); } });
+
+/* INIT */
+buildMonth('calJul','Jul'); buildMonth('calAug','Aug'); updateProgress(); buildChecklist();
+</script>
+</body>
+</html>
